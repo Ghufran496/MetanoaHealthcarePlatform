@@ -1,0 +1,33 @@
+# Cursor ignore rules
+# NOTE: These rules affect what Cursor/AI can read, not what Git commits.
+# Keep this file in the repo root.
+
+# --- General large/noisy folders to exclude from AI context ---
+.git/
+**/node_modules/
+**/dist/
+**/build/
+**/coverage/
+
+# --- OS/editor junk ---
+**/.DS_Store
+**/.vscode/
+**/.idea/
+
+# --- Logs ---
+**/*.log
+
+# --- Environment files are ignored by default for safety ---
+# .env
+# .env.*
+# **/.env
+# **/.env.*
+
+# --- Explicitly allow backend .env so Cursor can read it ---
+# Security: This only exposes secrets to the Cursor AI in this workspace.
+# It does NOT add them to Git history (still blocked by .gitignore).
+!metanoa-backend/.env
+
+# --- Explicitly allow all .env files for Cursor ---
+!**/.env
+!**/.env.* 

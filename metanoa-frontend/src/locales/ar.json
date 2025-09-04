@@ -1,0 +1,819 @@
+{
+  "common": {
+    "close": "إغلاق",
+    "cancel": "إلغاء",
+    "save_changes": "حفظ التغييرات",
+    "delete": "حذف",
+    "open_menu": "فتح القائمة",
+    "back": "رجوع",
+    "try_again": "المحاولة مرة أخرى",
+    "retry": "إعادة المحاولة",
+    "error_prefix": "خطأ:",
+    "loading": "جاري التحميل...",
+    "creating": "جاري الإنشاء...",
+    "actions": "الإجراءات"
+  },
+  "menu": {
+    "upgrade": "الترقية إلى برو",
+    "account": "الحساب",
+    "billing": "الفواتير",
+    "notifications": "الإشعارات",
+    "logout": "تسجيل الخروج",
+    "language": "اللغة",
+    "fontSize": "حجم الخط"
+  },
+  "user": {
+    "email": "البريد الإلكتروني"
+  },
+  "sidebar": {
+    "platform": "المنصة",
+    "home": "الرئيسية",
+    "calendar": "التقويم",
+    "clients": "العملاء",
+    "whatsapp": "واتساب",
+    "library": "المكتبة",
+    "playground": "ساحة اللعب",
+    "models": "النماذج",
+    "documentation": "التوثيق",
+    "settings": "الإعدادات",
+    "history": "السجل",
+    "starred": "المميزة",
+    "genesis": "جينيسيس",
+    "explorer": "إكسبلورر",
+    "quantum": "كوانتوم",
+    "introduction": "مقدمة",
+    "get_started": "ابدأ",
+    "tutorials": "الدروس",
+    "changelog": "سجل التغييرات",
+    "general": "عام",
+    "team": "الفريق",
+    "billing": "الفواتير",
+    "limits": "الحدود",
+    "design_engineering": "الهندسة التصميمية",
+    "sales_marketing": "المبيعات والتسويق",
+    "travel": "السفر"
+  },
+  "teams": {
+    "title": "العيادات",
+    "add_team": "إضافة عيادة"
+  },
+  "projects": {
+    "title": "المشاريع",
+    "view_project": "عرض المشروع",
+    "share_project": "مشاركة المشروع",
+    "delete_project": "حذف المشروع",
+    "more": "المزيد"
+  },
+  "documents": {
+    "title": "المستندات",
+    "open": "فتح",
+    "share": "مشاركة",
+    "delete": "حذف",
+    "more": "المزيد"
+  },
+  "header": {
+    "documents": "المستندات",
+    "github": "جيت هب"
+  },
+  "login": {
+    "company_name": "Metanoa",
+    "title": "تسجيل الدخول إلى حسابك",
+    "description": "أدخل بريدك الإلكتروني أدناه لتسجيل الدخول إلى حسابك",
+    "email": "البريد الإلكتروني",
+    "email_placeholder": "m@example.com",
+    "password": "كلمة المرور",
+    "forgot_password": "هل نسيت كلمة المرور؟",
+    "login_button": "تسجيل الدخول",
+    "logging_in": "جاري تسجيل الدخول...",
+    "or_continue_with": "أو تابع مع",
+    "login_with_github": "تسجيل الدخول عبر GitHub",
+    "no_account": "ليس لديك حساب؟",
+    "sign_up": "سجل الآن"
+  },
+  "clients": {
+    "title": "العملاء",
+    "add_client": "إضافة عميل",
+    "loading": "جاري تحميل العملاء...",
+    "error_loading": "خطأ في تحميل العملاء",
+    "create_success": "تم إنشاء العميل بنجاح!",
+    "creating": "جاري الإنشاء...",
+    "select_gender": "اختر الجنس",
+    "placeholders": {
+      "full_name": "الاسم الكامل",
+      "phone_number": "رقم الهاتف",
+      "email_address": "عنوان البريد الإلكتروني"
+    },
+    "columns": {
+      "name": "الاسم",
+      "mrn": "MRN",
+      "age": "العمر",
+      "dob": "تاريخ الميلاد",
+      "gender": "الجنس",
+      "phone": "الهاتف",
+      "email": "البريد الإلكتروني",
+      "actions": "الإجراءات",
+      "section_type": "نوع القسم",
+      "target": "الهدف",
+      "limit": "الحد"
+    },
+    "dialog": {
+      "placeholder_message": "سيتم تنفيذ نموذج إضافة العميل هنا",
+      "add_client": "إضافة عميل"
+    },
+    "search": {
+      "placeholder": "بحث",
+      "clear": "مسح البحث"
+    }
+  },
+  "table": {
+    "columns": {
+      "name": "الاسم",
+      "date": "التاريخ",
+      "score": "النتيجة",
+      "status": "الحالة",
+      "reviewer": "المراجع",
+      "target": "الهدف"
+    },
+    "status": {
+      "done": "تم",
+      "completed": "مكتمل",
+      "in_progress": "قيد التنفيذ",
+      "not_started": "لم يبدأ",
+      "pending": "في الانتظار"
+    },
+    "actions": {
+      "view": "عرض",
+      "edit": "تعديل",
+      "duplicate": "تكرار",
+      "delete": "حذف",
+      "header": "الإجراءات"
+    },
+    "reviewer": {
+      "assign": "تعيين مراجع"
+    },
+    "search_placeholder": "بحث...",
+    "add_button": "+ إضافة",
+    "confirmations": {
+      "delete_goal": "هل أنت متأكد من أنك تريد حذف هذا الهدف؟",
+      "delete_item": "هل أنت متأكد من أنك تريد حذف هذا العنصر؟"
+    }
+  },
+  "ai": {
+    "credits_required": "هذا الهدف غير متاح في بنك الأهداف."
+  },
+  "delete": {
+    "confirmation": {
+      "title": "هل أنت متأكد تماماً؟",
+      "description": "لا يمكن التراجع عن هذا الإجراء. سيتم حذف العنصر المحدد نهائياً وإزالته من خوادمنا.",
+      "confirm": "حذف"
+    }
+  },
+  "assessments": {
+    "completed_title": "التقييمات",
+    "available_title": "التقييمات المتاحة",
+    "add_assessment": "إضافة تقييم",
+    "loading": "جاري تحميل التقييمات...",
+    "click_to_start": "انقر لبدء هذا التقييم",
+    "delete": {
+      "title": "حذف استجابة التقييم",
+      "description": "هل أنت متأكد من أنك تريد حذف استجابة التقييم هذه؟ لا يمكن التراجع عن هذا الإجراء.",
+      "item_name": "استجابة التقييم"
+    },
+    "columns": {
+      "assessment_name": "اسم التقييم",
+      "date": "التاريخ",
+      "score": "النتيجة"
+    },
+    "cards": {
+      "speech_language": {
+        "title": "تقييم النطق واللغة",
+        "description": "تقييم شامل لمهارات النطق واللغة والتواصل."
+      },
+      "occupational": {
+        "title": "تقييم العلاج المهني",
+        "description": "تقييم المهارات الحركية الدقيقة والحسية ومهارات الحياة اليومية."
+      },
+      "psychoeducational": {
+        "title": "التقييم النفسي التربوي",
+        "description": "تقييم الأداء المعرفي والأكاديمي والعاطفي.\nهذا هو السطر الثاني من الوصف.\nهذا هو السطر الثالث من الوصف.\nهذا هو السطر الرابع من الوصف.\nهذا هو السطر الخامس من الوصف."
+      },
+      "physical": {
+        "title": "تقييم العلاج الطبيعي",
+        "description": "تقييم المهارات الحركية الكبيرة والتنقل والتطور البدني."
+      }
+    },
+    "status": {
+      "signed": "مُوقَّع",
+      "not_signed": "غير مُوقَّع",
+      "to_do": "للتنفيذ",
+      "draft": "مسودة",
+      "done": "تم",
+      "completed": "مكتمل",
+      "pending": "في الانتظار"
+    },
+    "report_title": "تقرير التقييم",
+    "complete_save_message": "أكمل واحفظ التقييم لتوليد التقرير.",
+    "report_notes_placeholder": "أضف ملاحظات التقرير هنا...",
+    "therapist_signature_placeholder": "توقيع المعالج",
+    "generate_report": "توليد التقرير",
+    "save_as_draft": "حفظ كمسودة",
+    "save": "حفظ",
+    "sign_report": "توقيع التقرير",
+    "save_assessment": "حفظ التقييم",
+    "assessment_form": "نموذج التقييم"
+  },
+  "sessions": {
+    "title": "الجلسات",
+    "add_session": "إضافة جلسة",
+    "edit_session": "تعديل الجلسة",
+    "loading": "جاري تحميل الجلسات...",
+    "delete": {
+      "title": "حذف الجلسة؟",
+      "description": "لا يمكن التراجع عن هذا الإجراء. سيتم حذف هذه الجلسة نهائياً وإزالتها من خوادمنا."
+    },
+    "columns": {
+      "session": "الجلسات",
+      "date": "التاريخ",
+      "therapist": "المعالج"
+    },
+    "dialog": {
+      "placeholder_message": "سيتم تنفيذ نموذج إضافة الجلسة هنا",
+      "add_session": "إضافة جلسة",
+      "update_session": "تحديث الجلسة",
+      "updating": "جاري التحديث..."
+    },
+    "plan": {
+      "title": "خطة الجلسة",
+      "placeholder": "أدخل تفاصيل خطة الجلسة هنا...",
+      "generate_from_goals": "إنشاء خطة من الأهداف",
+      "select_goals_placeholder": "حدد هدفاً واحداً أو أكثر تريد معالجته في هذه الجلسة وانقر على إنشاء خطة من الأهداف",
+      "generating": "جاري إنشاء خطة من الأهداف..."
+    },
+    "notes": {
+      "title": "ملاحظات الجلسة",
+      "placeholder": "أدخل ملاحظات الجلسة هنا...",
+      "generate_notes": "إنشاء ملاحظات SOAP",
+      "generating": "جاري الإنشاء..."
+    },
+    "goal_selection": {
+      "goals_to_cover": "الأهداف المراد تغطيتها في هذه الجلسة",
+      "selected_goals": "الأهداف المحددة"
+    }
+  },
+  "client_detail": {
+    "tabs": {
+      "progress": "التقدم",
+      "sessions": "الجلسات",
+      "goals": "الأهداف",
+      "assessments": "التقييمات",
+      "therapies": "العلاجات",
+      "reports": "التقارير",
+      "profile": "الملف الشخصي",
+      "billing": "الفواتير"
+    },
+    "tab_content": {
+      "progress": "محتوى التقدم",
+      "sessions": "محتوى الجلسات",
+      "goals": "محتوى الأهداف",
+      "reports": "محتوى التقارير",
+      "profile": "محتوى الملف الشخصي",
+      "billing": "محتوى الفواتير"
+    },
+    "departments": {
+      "speech_language": "النطق واللغة",
+      "ot": "العلاج المهني",
+      "education": "التعليم",
+      "psychology": "علم النفس"
+    },
+    "quarters": {
+      "q2": "الربع الثاني",
+      "q3": "الربع الثالث",
+      "q4": "الربع الرابع"
+    },
+    "loading_assessments": "جاري تحميل محتوى التقييم..."
+  },
+  "charts": {
+    "total_visitors": "إجمالي الزوار",
+    "total_visitors_description": "الإجمالي للشهور الثلاثة الماضية",
+    "total_visitors_description_short": "آخر 3 أشهر",
+    "select_time_range": "اختر قيمة",
+    "time_ranges": {
+      "last_3_months": "آخر 3 أشهر",
+      "last_30_days": "آخر 30 يوم",
+      "last_7_days": "آخر 7 أيام"
+    },
+    "cards": {
+      "total_revenue": {
+        "title": "إجمالي الإيرادات",
+        "trending": "في ارتفاع هذا الشهر",
+        "footer": "الزوار للشهور الستة الماضية"
+      },
+      "new_customers": {
+        "title": "العملاء الجدد",
+        "trending": "انخفاض 20% هذه الفترة",
+        "footer": "الاستحواذ يحتاج انتباه"
+      },
+      "active_accounts": {
+        "title": "الحسابات النشطة",
+        "trending": "احتفاظ قوي بالمستخدمين",
+        "footer": "الانخراط يتجاوز الأهداف"
+      },
+      "growth_rate": {
+        "title": "معدل النمو",
+        "trending": "زيادة ثابتة في الأداء",
+        "footer": "يلبي توقعات النمو"
+      }
+    }
+  },
+  "datatable": {
+    "no_results": "لا توجد نتائج.",
+    "rows_selected": "{{selected}} من {{total}} صف محددة.",
+    "rows_per_page": "الصفوف في الصفحة",
+    "page_info": "الصفحة {{current}} من {{total}}",
+    "go_to_first_page": "الذهاب إلى الصفحة الأولى",
+    "go_to_previous_page": "الذهاب إلى الصفحة السابقة",
+    "go_to_next_page": "الذهاب إلى الصفحة التالية",
+    "go_to_last_page": "الذهاب إلى الصفحة الأخيرة",
+    "customize_columns": "تخصيص الأعمدة",
+    "columns": "الأعمدة",
+    "select_all": "تحديد الكل",
+    "select_row": "تحديد الصف"
+  },
+  "goals": {
+    "title": "الأهداف",
+    "add_goal": "إضافة هدف",
+    "loading": "جاري تحميل الأهداف...",
+    "empty_state": "لم يتم العثور على أهداف",
+    "generate_plan": "إنشاء خطة جلسة",
+    "select_goals": "تحديد الأهداف",
+    "no_selected_goals": "لم يتم تحديد أهداف",
+    "no_goals_available": "لا توجد أهداف متاحة",
+    "progress": "تقدم الهدف",
+    "duplicate_success": "تم نسخ الهدف بنجاح",
+    "duplicate_error": "فشل في نسخ الهدف",
+    "summary": "ملخص الهدف",
+    "see_all_goals": "عرض جميع الأهداف",
+    "no_goals_selected": "يرجى تحديد هدف واحد على الأقل",
+    "description": {
+      "subtitle": "إضافة درجات المراجعة وتتبع التقدم"
+    },
+    "setup": {
+      "title": "قم بإعداد معايير الهدف وابدأ في تتبع التقدم",
+      "section_title": "الأهداف",
+      "client_goal": "أدخل هدف العميل هنا...",
+      "smart_goal_title": "الهدف الذكي",
+      "smart_goal": "أدخل الهدف الذكي هنا...",
+      "parameters_title": "إعداد معايير الهدف",
+      "parent_goal": "الهدف الأساسي"
+    },
+    "labels": {
+      "weight": "الوزن",
+      "baseline_gas": "نسبة GAS الأساسية:",
+      "target_gas": "نسبة GAS المستهدفة:",
+      "actual_gas": "نسبة GAS الفعلية:",
+      "combined_score": "النتيجة المجمعة",
+      "gas_scales": {
+        "baseline": "GAS الأساسي",
+        "target": "GAS المستهدف"
+      },
+      "importance": {
+        "title": "الأهمية",
+        "not_important": "غير مهم",
+        "somewhat_important": "مهم نوعاً ما",
+        "important": "مهم",
+        "very_important": "مهم جداً"
+      },
+      "difficulty": {
+        "title": "الصعوبة",
+        "very_easy": "سهل جداً",
+        "easy": "سهل",
+        "moderate": "متوسط",
+        "difficult": "صعب"
+      },
+      "assessment_date": "اختر تاريخ التقييم",
+      "gas_scale": {
+        "much_less_than_expected": "أقل بكثير من المتوقع",
+        "less_than_expected": "أقل من المتوقع",
+        "expected_level": "المستوى المتوقع",
+        "more_than_expected": "أكثر من المتوقع",
+        "much_more_than_expected": "أكثر بكثير من المتوقع",
+        "assessment_date_label": "تاريخ التقييم"
+      }
+    },
+    "review": {
+      "history": "سجل المراجعات",
+      "type": "نوع المراجعة",
+      "date": "تاريخ المراجعة",
+      "baseline": "خط الأساس",
+      "target": "الهدف",
+      "actual": "الفعلي",
+      "comments": "التعليقات",
+      "add_score": "إضافة درجة المراجعة",
+      "add_comments": "إضافة تعليقات حول هذه المراجعة",
+      "add_comments_placeholder": "أضف تعليقات حول هذه المراجعة...",
+      "add_summary_placeholder": "أضف ملخصاً لهذا الهدف المكتمل...",
+      "types": {
+        "monthly": "شهري",
+        "quarterly": "ربع سنوي",
+        "other": "آخر"
+      }
+    },
+    "goal": {
+      "progress": "تقدم الهدف",
+      "summary": "ملخص الهدف",
+      "expected_level": "المستوى المتوقع",
+      "gas_scales": "مقاييس GAS",
+      "status": {
+        "completed": "هدف مكتمل",
+        "ongoing": "هدف قيد التنفيذ",
+        "draft": "مسودة الهدف"
+      },
+      "setup": {
+        "title": "قم بإعداد معايير الهدف وابدأ في تتبع التقدم",
+        "client_goal": "أدخل هدف العميل هنا...",
+        "smart_goal": "أدخل الهدف الذكي هنا...",
+        "section_title": "الأهداف",
+        "parameters_title": "إعداد معايير الهدف",
+        "parent_goal": "الهدف الأساسي",
+        "smart_goal_title": "الهدف الذكي"
+      },
+      "description": {
+        "subtitle": "إضافة درجات المراجعة وتتبع التقدم",
+        "overview": "نظرة عامة على الهدف",
+        "progress_analysis": "تحليل التقدم"
+      }
+    },
+    "buttons": {
+      "save": "حفظ",
+      "saving": "جاري الحفظ...",
+      "generate_summary": "إنشاء ملخص",
+      "generating": "جاري الإنشاء...",
+      "start_goal": "بدء الهدف",
+      "starting": "جاري البدء..."
+    },
+    "actions": {
+      "complete_goal": "إكمال الهدف",
+      "completing": "جاري الإكمال...",
+      "adding": "جاري الإضافة..."
+    },
+    "errors": {
+      "failed_to_start_goal": "فشل في بدء الهدف",
+      "failed_to_start_goal_lower": "فشل في بدء الهدف",
+      "generic_start_goal": "حدث خطأ أثناء بدء الهدف",
+      "failed_to_fetch_goals": "فشل في جلب الأهداف"
+    },
+    "messages": {
+      "goal_summary_saved": "تم حفظ ملخص الهدف",
+      "goal_summary_saved_description": "تم حفظ ملخص الهدف بنجاح.",
+      "summary_generated": "تم إنشاء الملخص",
+      "summary_generated_description": "قام الذكاء الاصطناعي بإنشاء ملخص لهذا الهدف.",
+      "failed_to_generate_summary": "فشل في إنشاء الملخص",
+      "failed_to_generate_summary_description": "حدث خطأ أثناء إنشاء الملخص",
+      "failed_to_save_summary": "فشل في حفظ الملخص",
+      "failed_to_save_summary_description": "حدث خطأ أثناء حفظ ملخص الهدف"
+    },
+    "toasts": {
+      "goal_completed": "تم إكمال الهدف",
+      "goal_completed_description": "تم تحديد الهدف كمكتمل بنجاح.",
+      "failed_to_complete_goal": "فشل في إكمال الهدف",
+      "failed_to_complete_goal_description": "حدث خطأ أثناء إكمال الهدف",
+      "review_score_added": "تم إضافة درجة المراجعة",
+      "review_score_added_description": "تم إضافة مراجعة {{reviewType}} بنجاح مع درجة GAS {{actualGas}}",
+      "failed_to_add_review": "فشل في إضافة المراجعة",
+      "failed_to_add_review_description": "حدث خطأ أثناء إضافة المراجعة",
+      "failed_to_delete_review": "فشل في حذف المراجعة",
+      "failed_to_delete_review_description": "حدث خطأ أثناء حذف المراجعة",
+      "review_deleted": "تم حذف المراجعة",
+      "review_deleted_description": "تم حذف المراجعة بنجاح"
+    },
+    "dialogs": {
+      "complete_goal": {
+        "title": "إكمال الهدف؟",
+        "description": "سيؤدي هذا إلى تحديد الهدف كمكتمل. لن تتمكن من إضافة درجات المراجعة للهدف المكتمل.",
+        "confirm": "إكمال الهدف"
+      },
+      "delete_review": {
+        "title": "حذف المراجعة؟",
+        "description": "سيؤدي هذا إلى إزالة المراجعة من سجل المراجعات."
+      }
+    },
+    "status": {
+      "ongoing_goal": "هدف قيد التنفيذ",
+      "draft": "مسودة",
+      "ongoing": "جارية",
+      "completed": "مكتملة"
+    },
+    "chart": {
+      "goal_progress": "تقدم الهدف",
+      "baseline": "الخط الأساسي"
+    },
+    "goalProgress": {
+      "title": "تقدم الأهداف",
+      "tabs": {
+        "ongoing": "جارية",
+        "completed": "مكتملة"
+      },
+      "loading": "جاري تحميل الأقسام...",
+      "error": "خطأ في تحميل الأقسام: {{error}}",
+      "noGoals": "لم يتم العثور على أهداف {{tab}}.",
+      "target": "الهدف",
+      "loading_goals": "جاري تحميل الأهداف...",
+      "error_loading_departments": "خطأ في تحميل الأقسام: {{error}}"
+    },
+    "dialog": {
+      "generate_plan_title": "إنشاء خطة من الأهداف",
+      "generate_plan_description": "حدد الأهداف لإنشاء خطة جلسة"
+    }
+  },
+  "ui": {
+    "pagination": {
+      "go_to_previous_page": "الذهاب إلى الصفحة السابقة",
+      "go_to_next_page": "الذهاب إلى الصفحة التالية",
+      "more_pages": "المزيد من الصفحات"
+    },
+    "carousel": {
+      "previous_slide": "الشريحة السابقة",
+      "next_slide": "الشريحة التالية"
+    },
+    "dialog": {
+      "close": "إغلاق"
+    },
+    "sheet": {
+      "close": "إغلاق"
+    },
+    "command": {
+      "title": "لوحة الأوامر",
+      "description": "ابحث عن أمر للتشغيل..."
+    },
+    "sidebar": {
+      "toggle": "تبديل الشريط الجانبي"
+    },
+    "breadcrumb": {
+      "more": "المزيد"
+    }
+  },
+  "breadcrumb": {
+    "home": "الرئيسية",
+    "calendar": "التقويم",
+    "clients": "العملاء",
+    "whatsapp": "واتساب",
+    "library": "المكتبة",
+    "documents": "المستندات"
+  },
+  "tiptap": {
+    "toolbar": {
+      "undo": "تراجع",
+      "redo": "إعادة",
+      "bold": "عريض",
+      "italic": "مائل",
+      "strike": "شطب",
+      "underline": "تسطير",
+      "code": "كود",
+      "superscript": "أس علوي",
+      "subscript": "أس سفلي",
+      "heading": "عنوان",
+      "paragraph": "فقرة",
+      "bullet_list": "قائمة نقطية",
+      "ordered_list": "قائمة مرقمة",
+      "task_list": "قائمة المهام",
+      "blockquote": "اقتباس",
+      "code_block": "كتلة كود",
+      "text_align": {
+        "left": "محاذاة لليسار",
+        "center": "محاذاة للوسط",
+        "right": "محاذاة لليمين",
+        "justify": "ضبط"
+      },
+      "highlight": "تمييز",
+      "remove_highlight": "إزالة التمييز",
+      "highlight_colors": "ألوان التمييز",
+      "link": "رابط",
+      "paste_link": "الصق رابط...",
+      "apply_link": "تطبيق الرابط",
+      "open_link": "فتح في نافذة جديدة",
+      "remove_link": "إزالة الرابط",
+      "more": "المزيد"
+    },
+    "placeholder": {
+      "default": "ابدأ الكتابة...",
+      "assessment_report": "أضف ملاحظات التقرير هنا..."
+    }
+  },
+  "clientProfile": {
+    "loading": "جاري تحميل الملف الشخصي...",
+    "tabs": {
+      "overview": "نظرة عامة",
+      "history": "التاريخ",
+      "dashboard": "لوحة المعلومات"
+    },
+    "cards": {
+      "iLikeItWhen": "أحب عندما",
+      "iLearnBestWhen": "أتعلم بشكل أفضل عندما",
+      "iDontLikeItWhen": "لا أحب عندما",
+      "additionalInformation": "معلومات إضافية"
+    },
+    "overview": {
+      "contactInformation": "معلومات الاتصال",
+      "bio": "السيرة الذاتية",
+      "age": "العمر",
+      "editOverview": "تعديل النظرة العامة"
+    },
+    "history": {
+      "title": "التاريخ",
+      "addEntry": "إضافة إدخال",
+      "loading": "جاري تحميل التاريخ...",
+      "error": "خطأ: {{error}}",
+      "columns": {
+        "name": "الاسم",
+        "lastUpdated": "آخر تحديث"
+      }
+    },
+    "dashboard": {
+      "card2": "البطاقة 2",
+      "placeholder": "نص مؤقت للمحتوى المستقبلي",
+      "performanceMetrics": "مقاييس الأداء",
+      "recentActivity": "النشاط الأخير",
+      "goalsProgress": "تقدم الأهداف",
+      "sessionHistory": "تاريخ الجلسات",
+      "assessmentData": "بيانات التقييم",
+      "quickActions": "إجراءات سريعة",
+      "notifications": "الإشعارات",
+      "resources": "الموارد",
+      "settings": "الإعدادات",
+      "descriptions": {
+        "performanceMetrics": "مؤشرات الأداء الرئيسية والإحصائيات",
+        "recentActivity": "آخر تفاعلات العميل والتحديثات",
+        "goalsProgress": "حالة إكمال أهداف العميل",
+        "sessionHistory": "الجلسات العلاجية الأخيرة والملاحظات",
+        "assessmentData": "نتائج تقييم العميل والاتجاهات",
+        "quickActions": "المهام الشائعة والاختصارات",
+        "notifications": "التنبيهات والتذكيرات المهمة",
+        "resources": "الأدوات والمراجع المفيدة",
+        "settings": "التكوين والتفضيلات"
+      }
+    },
+    "goalProgress": {
+      "title": "تقدم الأهداف",
+      "tabs": {
+        "ongoing": "جارية",
+        "completed": "مكتملة"
+      },
+      "loading": "جاري تحميل الأقسام...",
+      "error": "خطأ في تحميل الأقسام: {{error}}",
+      "noGoals": "لم يتم العثور على أهداف {{tab}}.",
+      "target": "الهدف"
+    }
+  },
+  "dateFormats": {
+    "long": "MMMM do, yyyy",
+    "medium": "MMM dd, yyyy",
+    "short": "MM/dd/yyyy",
+    "table": "MMM dd, yyyy",
+    "input": "yyyy-MM-dd"
+  },
+  "calendar": {
+    "views": {
+      "day": "يوم",
+      "week": "أسبوع", 
+      "month": "شهر",
+      "agenda": "جدول أعمال",
+      "year": "سنة"
+    },
+    "actions": {
+      "schedule_session": "جدولة جلسة",
+      "create_event": "إنشاء حدث",
+      "edit_event": "تعديل حدث",
+      "close": "إغلاق",
+      "cancel": "إلغاء"
+    },
+    "navigation": {
+      "today": "اليوم",
+      "previous": "السابق",
+      "next": "التالي",
+      "all_users": "جميع المستخدمين"
+    },
+    "labels": {
+      "events": "أحداث",
+      "more": "المزيد",
+      "time": "الوقت",
+      "client": "العميل", 
+      "therapist": "المعالج",
+      "duration": "المدة",
+      "start": "البداية",
+      "end": "النهاية"
+    },
+    "weekdays": {
+      "sun": "أحد",
+      "mon": "اثنين",
+      "tue": "ثلاثاء",
+      "wed": "أربعاء",
+      "thu": "خميس",
+      "fri": "جمعة",
+      "sat": "سبت"
+    },
+    "messages": {
+      "no_events": "لا توجد أحداث مجدولة للشهر المحدد",
+      "happening_now": "يحدث الآن",
+      "no_appointments": "لا توجد مواعيد أو استشارات في الوقت الحالي",
+      "year_view_coming_soon": "عرض السنة قيد التطوير...",
+      "events_count": "عدد الأحداث:"
+    },
+    "validation": {
+      "date_required": "التاريخ مطلوب",
+      "start_time_required": "وقت البداية مطلوب", 
+      "end_time_required": "وقت النهاية مطلوب",
+      "client_required": "العميل مطلوب",
+      "therapist_required": "المعالج مطلوب",
+      "end_time_after_start": "يجب أن يكون وقت النهاية بعد وقت البداية",
+      "invalid_time_format": "تنسيق الوقت غير صحيح"
+    },
+    "form": {
+      "labels": {
+        "client": "العميل",
+        "therapist": "المعالج",
+        "date": "التاريخ",
+        "start_time": "وقت البداية",
+        "end_time": "وقت النهاية",
+        "duration": "المدة"
+      },
+      "placeholders": {
+        "search_clients": "البحث عن العملاء...",
+        "search_therapists": "البحث عن المعالجين...",
+        "select_start_time": "اختر وقت البداية"
+      },
+      "messages": {
+        "duration_select_start": "المدة: اختر وقت البداية",
+        "duration_format": "المدة: {{duration}}"
+      }
+    },
+    "date_formatting": {
+      "months": {
+        "january": "يناير",
+        "february": "فبراير",
+        "march": "مارس",
+        "april": "أبريل",
+        "may": "مايو",
+        "june": "يونيو",
+        "july": "يوليو",
+        "august": "أغسطس",
+        "september": "سبتمبر",
+        "october": "أكتوبر",
+        "november": "نوفمبر",
+        "december": "ديسمبر"
+      },
+      "month_abbreviations": {
+        "jan": "ينا",
+        "feb": "فبر",
+        "mar": "مار",
+        "apr": "أبر",
+        "may": "ماي",
+        "jun": "يون",
+        "jul": "يول",
+        "aug": "أغس",
+        "sep": "سبت",
+        "oct": "أكت",
+        "nov": "نوف",
+        "dec": "ديس"
+      }
+    }
+  },
+  "workspaces": {
+    "title": "مساحات العمل",
+    "create_new": "إنشاء مساحة عمل جديدة",
+    "create": "إنشاء مساحة عمل",
+    "search_placeholder": "البحث في مساحات العمل...",
+    "no_forms": "لا توجد نماذج بعد",
+    "form_count": "{{count}} نموذج{{count, plural, one {} other {ات}}}",
+    "no_results": {
+      "title": "لم يتم العثور على مساحات عمل",
+      "description": "لا توجد مساحات عمل تطابق \"{{query}}\". حاول تعديل مصطلحات البحث."
+    },
+    "empty": {
+      "title": "لا توجد مساحات عمل بعد",
+      "description": "أنشئ مساحة العمل الأولى لبدء تنظيم النماذج والمشاريع."
+    },
+    "rename": "إعادة تسمية",
+    "rename_title": "إعادة تسمية مساحة العمل",
+    "name_label": "اسم مساحة العمل",
+    "name_placeholder": "أدخل اسم مساحة العمل...",
+    "delete": {
+      "title": "حذف مساحة العمل",
+      "description": "هل أنت متأكد من أنك تريد حذف مساحة العمل \"{{name}}\"؟ لا يمكن التراجع عن هذا الإجراء وستتم إزالة جميع النماذج والبيانات داخل هذه المساحة نهائياً.",
+      "confirm": "حذف مساحة العمل"
+    }
+  },
+  "appointments": {
+    "title": "المواعيد",
+    "subtitle": "مواعيد اليوم",
+    "pick_a_date": "اختر تاريخاً",
+    "loading": "جاري تحميل المرضى...",
+    "error": "خطأ:",
+    "table": {
+      "caption": "قائمة المرضى",
+      "name": "الاسم",
+      "mrn": "MRN",
+      "age": "العمر",
+      "time": "وقت الموعد"
+    }
+  }
+}

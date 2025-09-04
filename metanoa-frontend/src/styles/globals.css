@@ -1,0 +1,304 @@
+
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* Global styles for Tailwind CSS and shadcn UI */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  --radius: 0.625rem;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+  
+  /* Font size scale - Base sizes */
+  --font-size-xs: 0.75rem;    /* 12px */
+  --font-size-sm: 0.875rem;   /* 14px */
+  --font-size-base: 1rem;     /* 16px */
+  --font-size-lg: 1.125rem;   /* 18px */
+  --font-size-xl: 1.25rem;    /* 20px */
+  --font-size-2xl: 1.5rem;    /* 24px */
+  --font-size-3xl: 1.875rem;  /* 30px */
+  --font-size-4xl: 2.25rem;   /* 36px */
+  --font-size-5xl: 3rem;      /* 48px */
+  
+  /* Font size multiplier for user preferences */
+  --font-size-multiplier: 1; /* Default: Medium size */
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    /* Ensure medium font size is always applied by default */
+    --font-size-multiplier: 1;
+  }
+}
+
+@layer components {
+  /* Font size multiplier classes for user preferences */
+  .font-size-small {
+    --font-size-multiplier: 0.875; /* Tailwind text-sm */
+  }
+
+  .font-size-medium {
+    --font-size-multiplier: 1; /* Tailwind text-base */
+  }
+
+  .font-size-large {
+    --font-size-multiplier: 1.125; /* Tailwind text-lg */
+  }
+
+  .font-size-x-large {
+    --font-size-multiplier: 1.25; /* Tailwind text-xl */
+  }
+  
+  /* Override Tailwind font size classes to use our CSS variables */
+  .text-xs {
+    font-size: calc(var(--font-size-xs) * var(--font-size-multiplier)) !important;
+  }
+  
+  .text-sm {
+    font-size: calc(var(--font-size-sm) * var(--font-size-multiplier)) !important;
+  }
+  
+  .text-base {
+    font-size: calc(var(--font-size-base) * var(--font-size-multiplier)) !important;
+  }
+  
+  .text-lg {
+    font-size: calc(var(--font-size-lg) * var(--font-size-multiplier)) !important;
+  }
+  
+  .text-xl {
+    font-size: calc(var(--font-size-xl) * var(--font-size-multiplier)) !important;
+  }
+  
+  .text-2xl {
+    font-size: calc(var(--font-size-2xl) * var(--font-size-multiplier)) !important;
+  }
+  
+  .text-3xl {
+    font-size: calc(var(--font-size-3xl) * var(--font-size-multiplier)) !important;
+  }
+  
+  .text-4xl {
+    font-size: calc(var(--font-size-4xl) * var(--font-size-multiplier)) !important;
+  }
+  
+  .text-5xl {
+    font-size: calc(var(--font-size-5xl) * var(--font-size-multiplier)) !important;
+  }
+  
+  /* Ensure consistent row height regardless of features */
+  .data-table-row {
+    min-height: 45px; /* Match the height when drag handles are present */
+  }
+  
+  /* Ensure consistent cell height */
+  .data-table-row td {
+    height: 45px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    vertical-align: middle;
+  }
+  
+  /* Fixed width for control columns */
+  .data-table-control-column {
+    width: 40px;
+  }
+  
+  /* Prevent column shifting during pagination */
+  .data-table-container table {
+    table-layout: auto;
+    width: 100%;
+    min-width: 800px; /* Adjusted for better responsiveness */
+  }
+  
+  /* Ensure columns maintain their widths */
+  .data-table-container th,
+  .data-table-container td {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  
+  /* Ensure proper horizontal scrolling */
+  .data-table-container {
+    scrollbar-width: thin;
+    scrollbar-color: hsl(var(--muted)) transparent;
+  }
+  
+  .data-table-container::-webkit-scrollbar {
+    height: 8px;
+  }
+  
+  .data-table-container::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  
+  .data-table-container::-webkit-scrollbar-thumb {
+    background-color: hsl(var(--muted));
+    border-radius: 4px;
+  }
+  
+  .data-table-container::-webkit-scrollbar-thumb:hover {
+    background-color: hsl(var(--muted-foreground));
+  }
+  
+  /* Custom scrollbar for dialogs */
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: hsl(var(--background));
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: hsl(var(--muted-foreground) / 0.3);
+    border-radius: 3px;
+    transition: background-color 0.2s ease;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--muted-foreground) / 0.6);
+  }
+  
+  /* Firefox scrollbar */
+  .custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: hsl(var(--muted-foreground) / 0.3) transparent;
+  }
+  
+  /* Minimal CSS for TipTap editor sticky behavior in Edit Session */
+  .edit-session-tiptap-sticky .tiptap-editor-wrapper .tiptap-toolbar[data-variant="floating"] {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 20 !important;
+  }
+  
+  /* Custom responsive grid for date/time fields - now using flexbox */
+  .date-time-responsive {
+    /* Legacy class - now using flexbox layout */
+  }
+
+  /* Signature cursive font */
+  .font-cursive {
+    font-family: 'Brush Script MT', 'Lucida Handwriting', 'Segoe Script', cursive;
+    font-style: italic;
+  }
+
+  @media (max-width: 1024px) {
+    .data-table-container th,
+    .data-table-container td {
+      width: auto; /* Allow automatic adjustment */
+    }
+  }
+
+} 

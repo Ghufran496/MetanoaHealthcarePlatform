@@ -1,0 +1,639 @@
+{
+  "common": {
+    "close": "Schließen",
+    "cancel": "Abbrechen",
+    "save_changes": "Änderungen speichern",
+    "delete": "Löschen",
+    "open_menu": "Menü öffnen",
+    "back": "Zurück",
+    "try_again": "Erneut versuchen",
+    "retry": "Wiederholen",
+    "error_prefix": "Fehler:",
+    "loading": "Wird geladen...",
+    "creating": "Wird erstellt...",
+    "actions": "Aktionen"
+  },
+  "menu": {
+    "upgrade": "Upgrade auf Pro",
+    "account": "Konto",
+    "billing": "Abrechnung",
+    "notifications": "Benachrichtigungen",
+    "logout": "Abmelden",
+    "language": "Sprache",
+    "fontSize": "Schriftgröße"
+  },
+  "user": {
+    "email": "E-Mail"
+  },
+  "sidebar": {
+    "platform": "Plattform",
+    "home": "Startseite",
+    "calendar": "Kalender",
+    "clients": "Kunden",
+    "whatsapp": "WhatsApp",
+    "library": "Bibliothek",
+    "playground": "Spielwiese",
+    "models": "Modelle",
+    "documentation": "Dokumentation",
+    "settings": "Einstellungen",
+    "history": "Verlauf",
+    "starred": "Favoriten",
+    "genesis": "Genesis",
+    "explorer": "Explorer",
+    "quantum": "Quanten",
+    "introduction": "Einführung",
+    "get_started": "Loslegen",
+    "tutorials": "Tutorials",
+    "changelog": "Änderungsprotokoll",
+    "general": "Allgemein",
+    "team": "Team",
+    "billing": "Abrechnung",
+    "limits": "Grenzen",
+    "design_engineering": "Konstruktionstechnik",
+    "sales_marketing": "Vertrieb & Marketing",
+    "travel": "Reisen"
+  },
+  "teams": {
+    "title": "Kliniken",
+    "add_team": "Klinik hinzufügen"
+  },
+  "projects": {
+    "title": "Projekte",
+    "view_project": "Projekt anzeigen",
+    "share_project": "Projekt teilen",
+    "delete_project": "Projekt löschen",
+    "more": "Mehr"
+  },
+  "documents": {
+    "title": "Dokumente",
+    "open": "Öffnen",
+    "share": "Teilen",
+    "delete": "Löschen",
+    "more": "Mehr"
+  },
+  "header": {
+    "documents": "Dokumente",
+    "github": "GitHub"
+  },
+  "login": {
+    "company_name": "Metanoa",
+    "title": "Melden Sie sich bei Ihrem Konto an",
+    "description": "Geben Sie unten Ihre E-Mail-Adresse ein, um sich bei Ihrem Konto anzumelden",
+    "email": "E-Mail",
+    "email_placeholder": "m@example.com",
+    "password": "Passwort",
+    "forgot_password": "Passwort vergessen?",
+    "login_button": "Anmelden",
+    "logging_in": "Anmeldung läuft...",
+    "or_continue_with": "Oder weiter mit",
+    "login_with_github": "Mit GitHub anmelden",
+    "no_account": "Sie haben noch kein Konto?",
+    "sign_up": "Registrieren"
+  },
+  "clients": {
+    "title": "Kunden",
+    "add_client": "Kunde hinzufügen",
+    "loading": "Kunden werden geladen...",
+    "error_loading": "Fehler beim Laden der Kunden",
+    "create_success": "Kunde erfolgreich erstellt!",
+    "creating": "Wird erstellt...",
+    "select_gender": "Geschlecht auswählen",
+    "placeholders": {
+      "full_name": "Vollständiger Name",
+      "phone_number": "Telefonnummer",
+      "email_address": "E-Mail-Adresse"
+    },
+    "columns": {
+      "name": "Name",
+      "mrn": "MRN",
+      "age": "Alter",
+      "dob": "Geburtsdatum",
+      "gender": "Geschlecht",
+      "phone": "Telefon",
+      "email": "E-Mail",
+      "actions": "Aktionen",
+      "section_type": "Abschnittstyp",
+      "target": "Ziel",
+      "limit": "Grenze"
+    },
+    "dialog": {
+      "placeholder_message": "Das Formular zum Hinzufügen von Kunden wird hier implementiert",
+      "add_client": "Kunde hinzufügen"
+    },
+    "search": {
+      "placeholder": "Suchen",
+      "clear": "Suche löschen"
+    }
+  },
+  "table": {
+    "columns": {
+      "name": "Name",
+      "date": "Datum",
+      "score": "Punktzahl",
+      "status": "Status",
+      "reviewer": "Prüfer",
+      "target": "Ziel"
+    },
+    "status": {
+      "done": "Erledigt",
+      "completed": "Abgeschlossen",
+      "in_progress": "In Bearbeitung",
+      "not_started": "Nicht gestartet",
+      "pending": "Ausstehend"
+    },
+    "actions": {
+      "view": "Anzeigen",
+      "edit": "Bearbeiten",
+      "duplicate": "Duplizieren",
+      "delete": "Löschen",
+      "header": "Aktionen"
+    },
+    "reviewer": {
+      "assign": "Prüfer zuweisen"
+    },
+    "search_placeholder": "Suchen...",
+    "add_button": "+ Hinzufügen",
+    "confirmations": {
+      "delete_goal": "Sind Sie sicher, dass Sie dieses Ziel löschen möchten?",
+      "delete_item": "Sind Sie sicher, dass Sie dieses Element löschen möchten?"
+    }
+  },
+  "ai": {
+    "credits_required": "KI-Guthaben erforderlich"
+  },
+  "delete": {
+    "confirmation": {
+      "title": "Sind Sie absolut sicher?",
+      "description": "Diese Aktion kann nicht rückgängig gemacht werden. Dies wird das ausgewählte Element dauerhaft löschen und von unseren Servern entfernen.",
+      "confirm": "Löschen"
+    }
+  },
+  "assessments": {
+    "completed_title": "Bewertungen",
+    "available_title": "Verfügbare Bewertungen",
+    "add_assessment": "Bewertung hinzufügen",
+    "loading": "Bewertungen werden geladen...",
+    "click_to_start": "Klicken Sie, um diese Bewertung zu starten",
+    "delete": {
+      "title": "Bewertungsantwort löschen",
+      "description": "Sind Sie sicher, dass Sie diese Bewertungsantwort löschen möchten? Diese Aktion kann nicht rückgängig gemacht werden.",
+      "item_name": "Bewertungsantwort"
+    },
+    "columns": {
+      "assessment_name": "Bewertungsname",
+      "date": "Datum",
+      "score": "Punktzahl"
+    },
+    "cards": {
+      "speech_language": {
+        "title": "Sprach- und Sprechbewertung",
+        "description": "Umfassende Bewertung von Sprach-, Sprech- und Kommunikationsfähigkeiten."
+      },
+      "occupational": {
+        "title": "Ergotherapie-Bewertung",
+        "description": "Bewertung von Feinmotorik, sensorischen und alltäglichen Lebensfähigkeiten."
+      },
+      "psychoeducational": {
+        "title": "Psycho-pädagogische Bewertung",
+        "description": "Bewertung der kognitiven, akademischen und emotionalen Funktionsweise.\nDies ist die zweite Zeile der Beschreibung.\nDies ist die dritte Zeile der Beschreibung.\nDies ist die vierte Zeile der Beschreibung.\nDies ist die fünfte Zeile der Beschreibung."
+      },
+      "physical": {
+        "title": "Physiotherapie-Bewertung",
+        "description": "Bewertung der Grobmotorik, Mobilität und körperlichen Entwicklung."
+      }
+    },
+    "status": {
+      "signed": "Unterzeichnet",
+      "not_signed": "Nicht unterzeichnet",
+      "to_do": "Zu erledigen",
+      "draft": "Entwurf",
+      "done": "Erledigt",
+      "completed": "Abgeschlossen",
+      "pending": "Ausstehend"
+    },
+    "report_title": "Bewertungsbericht",
+    "complete_save_message": "Vervollständigen und speichern Sie die Bewertung, um den Bericht zu generieren.",
+    "report_notes_placeholder": "Fügen Sie hier Ihre Berichtsnotizen hinzu...",
+    "therapist_signature_placeholder": "Therapeutenunterschrift",
+    "generate_report": "Bericht generieren",
+    "save_as_draft": "Als Entwurf speichern",
+    "save": "Speichern",
+    "sign_report": "Bericht unterschreiben",
+    "save_assessment": "Bewertung speichern",
+    "assessment_form": "Bewertungsformular"
+  },
+  "sessions": {
+    "title": "Sitzungen",
+    "add_session": "Sitzung hinzufügen",
+    "edit_session": "Sitzung bearbeiten",
+    "loading": "Sitzungen werden geladen...",
+    "delete": {
+      "title": "Sitzung löschen?",
+      "description": "Diese Aktion kann nicht rückgängig gemacht werden. Dies wird diese Sitzung dauerhaft löschen und von unseren Servern entfernen."
+    },
+    "columns": {
+      "session": "Sitzungen",
+      "date": "Datum",
+      "therapist": "Therapeut"
+    },
+    "dialog": {
+      "placeholder_message": "Das Formular zum Hinzufügen von Sitzungen wird hier implementiert",
+      "add_session": "Sitzung hinzufügen",
+      "update_session": "Sitzung aktualisieren",
+      "updating": "Wird aktualisiert..."
+    },
+    "plan": {
+      "title": "Sitzungsplan",
+      "placeholder": "Geben Sie hier die Details Ihres Sitzungsplans ein...",
+      "generate_from_goals": "Plan aus Zielen generieren"
+    },
+    "notes": {
+      "title": "Sitzungsnotizen",
+      "placeholder": "Geben Sie hier Ihre Sitzungsnotizen ein...",
+      "generate_notes": "SOAP Notizen generieren",
+      "generating": "Wird generiert..."
+    },
+    "goal_selection": {
+      "goals_to_cover": "Ziele für diese Sitzung",
+      "selected_goals": "Ausgewählte Ziele"
+    }
+  },
+  "client_detail": {
+    "tabs": {
+      "progress": "Fortschritt",
+      "sessions": "Sitzungen",
+      "goals": "Ziele",
+      "assessments": "Bewertungen",
+      "therapies": "Therapien",
+      "reports": "Berichte",
+      "profile": "Profil",
+      "billing": "Abrechnung"
+    },
+    "tab_content": {
+      "progress": "Fortschrittsinhalt",
+      "sessions": "Sitzungsinhalt",
+      "goals": "Zielinhalt",
+      "reports": "Berichtsinhalt",
+      "profile": "Profilinhalt",
+      "billing": "Abrechnungsinhalt"
+    },
+    "departments": {
+      "speech_language": "Sprache und Sprechen",
+      "ot": "Ergotherapie",
+      "education": "Bildung",
+      "psychology": "Psychologie"
+    },
+    "quarters": {
+      "q2": "Quartal 2",
+      "q3": "Quartal 3",
+      "q4": "Quartal 4"
+    },
+    "loading_assessments": "Bewertungsinhalt wird geladen..."
+  },
+  "charts": {
+    "total_visitors": "Gesamtbesucher",
+    "total_visitors_description": "Gesamt der letzten 3 Monate",
+    "total_visitors_description_short": "Letzte 3 Monate",
+    "select_time_range": "Wert auswählen",
+    "time_ranges": {
+      "last_3_months": "Letzte 3 Monate",
+      "last_30_days": "Letzte 30 Tage",
+      "last_7_days": "Letzte 7 Tage"
+    },
+    "cards": {
+      "total_revenue": {
+        "title": "Gesamteinnahmen",
+        "trending": "Steigender Trend diesen Monat",
+        "footer": "Besucher der letzten 6 Monate"
+      },
+      "new_customers": {
+        "title": "Neue Kunden",
+        "trending": "20% Rückgang in diesem Zeitraum",
+        "footer": "Akquisition benötigt Aufmerksamkeit"
+      },
+      "active_accounts": {
+        "title": "Aktive Konten",
+        "trending": "Starke Benutzerbindung",
+        "footer": "Engagement übertrifft Ziele"
+      },
+      "growth_rate": {
+        "title": "Wachstumsrate",
+        "trending": "Stetige Leistungssteigerung",
+        "footer": "Erfüllt Wachstumsprognosen"
+      }
+    }
+  },
+  "datatable": {
+    "no_results": "Keine Ergebnisse.",
+    "rows_selected": "{{selected}} von {{total}} Zeile(n) ausgewählt.",
+    "rows_per_page": "Zeilen pro Seite",
+    "page_info": "Seite {{current}} von {{total}}",
+    "go_to_first_page": "Zur ersten Seite",
+    "go_to_previous_page": "Zur vorherigen Seite",
+    "go_to_next_page": "Zur nächsten Seite",
+    "go_to_last_page": "Zur letzten Seite",
+    "customize_columns": "Spalten anpassen",
+    "columns": "Spalten",
+    "select_all": "Alle auswählen",
+    "select_row": "Zeile auswählen"
+  },
+  "goals": {
+    "title": "Ziele",
+    "add_goal": "Ziel hinzufügen",
+    "loading": "Ziele werden geladen...",
+    "empty_state": "Keine Ziele gefunden",
+    "generate_plan": "Sitzungsplan generieren",
+    "select_goals": "Ziele auswählen",
+    "no_goals_selected": "Bitte wählen Sie mindestens ein Ziel aus",
+    "no_goals_available": "Keine Ziele verfügbar",
+    "duplicate_success": "Ziel erfolgreich dupliziert",
+    "duplicate_error": "Fehler beim Duplizieren des Ziels",
+    "see_all_goals": "Alle Ziele anzeigen",
+    "description": {
+      "subtitle": "Bewertungen hinzufügen und Fortschritt verfolgen"
+    },
+    "labels": {
+      "weight": "Gewichtung",
+      "baseline_gas": "Baseline GAS:",
+      "target_gas": "Ziel-GAS:",
+      "actual_gas": "Tatsächliche GAS:",
+      "combined_score": "Kombinierte Punktzahl"
+    },
+    "status": {
+      "draft": "Entwurf",
+      "ongoing": "Laufend",
+      "completed": "Abgeschlossen"
+    },
+    "chart": {
+      "goal_progress": "Ziel-Fortschritt",
+      "baseline": "Ausgangswert"
+    },
+    "goalProgress": {
+      "title": "Ziel-Fortschritt",
+      "tabs": {
+        "ongoing": "Laufend",
+        "completed": "Abgeschlossen"
+      },
+      "loading": "Abteilungen werden geladen...",
+      "error": "Fehler beim Laden der Abteilungen: {{error}}",
+      "noGoals": "Keine {{tab}} Ziele gefunden.",
+      "target": "Ziel"
+    },
+    "dialog": {
+      "generate_plan_title": "Plan aus Zielen generieren",
+      "generate_plan_description": "Wählen Sie Ziele aus, um einen Sitzungsplan zu generieren"
+    }
+  },
+  "ui": {
+    "pagination": {
+      "go_to_previous_page": "Zur vorherigen Seite",
+      "go_to_next_page": "Zur nächsten Seite",
+      "more_pages": "Weitere Seiten"
+    },
+    "carousel": {
+      "previous_slide": "Vorherige Folie",
+      "next_slide": "Nächste Folie"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "sheet": {
+      "close": "Schließen"
+    },
+    "command": {
+      "title": "Befehls-Palette",
+      "description": "Nach einem Befehl zum Ausführen suchen..."
+    },
+    "sidebar": {
+      "toggle": "Seitenleiste umschalten"
+    },
+    "breadcrumb": {
+      "more": "Mehr"
+    }
+  },
+  "breadcrumb": {
+    "home": "Startseite",
+    "calendar": "Kalender",
+    "clients": "Kunden",
+    "whatsapp": "WhatsApp",
+    "library": "Bibliothek",
+    "documents": "Dokumente"
+  },
+  "tiptap": {
+    "toolbar": {
+      "undo": "Rückgängig",
+      "redo": "Wiederholen",
+      "bold": "Fett",
+      "italic": "Kursiv",
+      "strike": "Durchgestrichen",
+      "underline": "Unterstrichen",
+      "code": "Code",
+      "superscript": "Hochgestellt",
+      "subscript": "Tiefgestellt",
+      "heading": "Überschrift",
+      "paragraph": "Absatz",
+      "bullet_list": "Aufzählungsliste",
+      "ordered_list": "Nummerierte Liste",
+      "task_list": "Aufgabenliste",
+      "blockquote": "Zitat",
+      "code_block": "Code-Block",
+      "text_align": {
+        "left": "Links ausrichten",
+        "center": "Zentrieren",
+        "right": "Rechts ausrichten",
+        "justify": "Blocksatz"
+      },
+      "highlight": "Hervorheben",
+      "remove_highlight": "Hervorhebung entfernen",
+      "highlight_colors": "Hervorhebungsfarben",
+      "link": "Link",
+      "paste_link": "Link einfügen...",
+      "apply_link": "Link anwenden",
+      "open_link": "In neuem Fenster öffnen",
+      "remove_link": "Link entfernen",
+      "more": "Mehr"
+    },
+    "placeholder": {
+      "default": "Beginnen Sie mit dem Tippen...",
+      "assessment_report": "Fügen Sie hier Ihre Berichtsnotizen hinzu..."
+    }
+  },
+  "clientProfile": {
+    "loading": "Profil wird geladen...",
+    "tabs": {
+      "overview": "Übersicht",
+      "history": "Verlauf",
+      "dashboard": "Dashboard"
+    },
+    "cards": {
+      "iLikeItWhen": "Ich mag es, wenn",
+      "iLearnBestWhen": "Ich lerne am besten, wenn",
+      "iDontLikeItWhen": "Ich mag es nicht, wenn",
+      "additionalInformation": "Zusätzliche Informationen"
+    },
+    "overview": {
+      "contactInformation": "Kontaktinformationen",
+      "bio": "Biografie",
+      "age": "Alter",
+      "editOverview": "Übersicht bearbeiten"
+    },
+    "history": {
+      "title": "Verlauf",
+      "addEntry": "Eintrag hinzufügen",
+      "loading": "Verlauf wird geladen...",
+      "error": "Fehler: {{error}}",
+      "columns": {
+        "name": "Name",
+        "lastUpdated": "Zuletzt aktualisiert"
+      }
+    },
+    "dashboard": {
+      "card2": "Karte 2",
+      "placeholder": "Platzhalter für zukünftigen Inhalt",
+      "performanceMetrics": "Leistungsmetriken",
+      "recentActivity": "Aktuelle Aktivität",
+      "goalsProgress": "Ziel-Fortschritt",
+      "sessionHistory": "Sitzungsverlauf",
+      "assessmentData": "Bewertungsdaten",
+      "quickActions": "Schnellaktionen",
+      "notifications": "Benachrichtigungen",
+      "resources": "Ressourcen",
+      "settings": "Einstellungen",
+      "descriptions": {
+        "performanceMetrics": "Wichtige Leistungsindikatoren und Statistiken",
+        "recentActivity": "Neueste Kundeninteraktionen und Updates",
+        "goalsProgress": "Status der Kundenzielerreichung",
+        "sessionHistory": "Neueste Therapiesitzungen und Notizen",
+        "assessmentData": "Kundenbewertungsergebnisse und Trends",
+        "quickActions": "Häufige Aufgaben und Verknüpfungen",
+        "notifications": "Wichtige Warnungen und Erinnerungen",
+        "resources": "Nützliche Tools und Referenzen",
+        "settings": "Konfiguration und Präferenzen"
+      }
+    },
+    "goalProgress": {
+      "title": "Ziel-Fortschritt",
+      "tabs": {
+        "ongoing": "Laufend",
+        "completed": "Abgeschlossen"
+      },
+      "loading": "Abteilungen werden geladen...",
+      "error": "Fehler beim Laden der Abteilungen: {{error}}",
+      "noGoals": "Keine {{tab}} Ziele gefunden.",
+      "target": "Ziel"
+    }
+  },
+  "dateFormats": {
+    "long": "MMMM do, yyyy",
+    "medium": "MMM dd, yyyy",
+    "short": "MM/dd/yyyy",
+    "table": "MMM dd, yyyy",
+    "input": "yyyy-MM-dd"
+  },
+  "calendar": {
+    "views": {
+      "day": "Tag",
+      "week": "Woche", 
+      "month": "Monat",
+      "agenda": "Agenda",
+      "year": "Jahr"
+    },
+    "actions": {
+      "schedule_session": "Sitzung planen",
+      "create_event": "Ereignis erstellen",
+      "edit_event": "Ereignis bearbeiten",
+      "close": "Schließen",
+      "cancel": "Abbrechen"
+    },
+    "navigation": {
+      "today": "Heute",
+      "previous": "Zurück",
+      "next": "Weiter",
+      "all_users": "Alle Benutzer"
+    },
+    "labels": {
+      "events": "Ereignisse",
+      "more": "mehr",
+      "time": "Zeit",
+      "client": "Kunde", 
+      "therapist": "Therapeut",
+      "duration": "Dauer",
+      "start": "Start",
+      "end": "Ende"
+    },
+    "weekdays": {
+      "sun": "So",
+      "mon": "Mo",
+      "tue": "Di",
+      "wed": "Mi",
+      "thu": "Do",
+      "fri": "Fr",
+      "sat": "Sa"
+    },
+    "messages": {
+      "no_events": "Keine Ereignisse für den ausgewählten Monat geplant",
+      "happening_now": "Passiert jetzt",
+      "no_appointments": "Derzeit keine Termine oder Beratungen",
+      "year_view_coming_soon": "Jahresansicht wird bald implementiert...",
+      "events_count": "Ereignisse:"
+    },
+    "validation": {
+      "date_required": "Datum ist erforderlich",
+      "start_time_required": "Startzeit ist erforderlich", 
+      "end_time_required": "Endzeit ist erforderlich",
+      "client_required": "Kunde ist erforderlich",
+      "therapist_required": "Therapeut ist erforderlich",
+      "end_time_after_start": "Endzeit muss nach Startzeit liegen",
+      "invalid_time_format": "Ungültiges Zeitformat"
+    },
+    "form": {
+      "labels": {
+        "client": "Kunde",
+        "therapist": "Therapeut",
+        "date": "Datum",
+        "start_time": "Startzeit",
+        "end_time": "Endzeit",
+        "duration": "Dauer"
+      },
+      "placeholders": {
+        "search_clients": "Kunden suchen...",
+        "search_therapists": "Therapeuten suchen...",
+        "select_start_time": "Startzeit auswählen"
+      },
+      "messages": {
+        "duration_select_start": "Dauer: Startzeit auswählen",
+        "duration_format": "Dauer: {{duration}}"
+      }
+    },
+    "date_formatting": {
+      "months": {
+        "january": "Januar",
+        "february": "Februar",
+        "march": "März",
+        "april": "April",
+        "may": "Mai",
+        "june": "Juni",
+        "july": "Juli",
+        "august": "August",
+        "september": "September",
+        "october": "Oktober",
+        "november": "November",
+        "december": "Dezember"
+      },
+      "month_abbreviations": {
+        "jan": "Jan",
+        "feb": "Feb",
+        "mar": "Mär",
+        "apr": "Apr",
+        "may": "Mai",
+        "jun": "Jun",
+        "jul": "Jul",
+        "aug": "Aug",
+        "sep": "Sep",
+        "oct": "Okt",
+        "nov": "Nov",
+        "dec": "Dez"
+      }
+    }
+  }
+}

@@ -1,0 +1,236 @@
+[
+  {
+    "id": "msg-1",
+    "conversationId": "6c84fb90-12c4-11e1-840d-7b25c5ee775a",
+    "content": "Hi William, how are you feeling today?",
+    "timestamp": "2023-10-22T08:30:00",
+    "isFromMe": true,
+    "messageType": "text",
+    "status": "read"
+  },
+  {
+    "id": "msg-2",
+    "conversationId": "6c84fb90-12c4-11e1-840d-7b25c5ee775a",
+    "content": "I'm feeling a bit anxious about my presentation tomorrow. The techniques we discussed last session helped, but I'm still nervous.",
+    "timestamp": "2023-10-22T08:32:00",
+    "isFromMe": false,
+    "messageType": "text",
+    "status": "read"
+  },
+  {
+    "id": "msg-3",
+    "conversationId": "6c84fb90-12c4-11e1-840d-7b25c5ee775a",
+    "content": "That's completely normal, William. Remember the 4-7-8 breathing technique we practiced? Try it for 5 minutes before your presentation.",
+    "timestamp": "2023-10-22T08:35:00",
+    "isFromMe": true,
+    "messageType": "text",
+    "status": "read"
+  },
+  {
+    "id": "msg-4",
+    "conversationId": "6c84fb90-12c4-11e1-840d-7b25c5ee775a",
+    "content": "Thank you for the session today. I'm feeling much better about the anxiety management techniques we discussed.",
+    "timestamp": "2023-10-22T09:00:00",
+    "isFromMe": false,
+    "messageType": "text",
+    "status": "delivered"
+  },
+  {
+    "id": "msg-5",
+    "conversationId": "6c84fb90-12c4-11e1-840d-7b25c5ee775a",
+    "content": "You're welcome! I'm glad the techniques are helping. Keep practicing them daily.",
+    "timestamp": "2023-10-22T09:02:00",
+    "isFromMe": true,
+    "messageType": "text",
+    "status": "sent"
+  },
+  {
+    "id": "msg-6",
+    "conversationId": "110e8400-e29b-11d4-a716-446655440000",
+    "content": "Hi Alice, how has your week been?",
+    "timestamp": "2023-10-22T10:00:00",
+    "isFromMe": true,
+    "messageType": "text",
+    "status": "read"
+  },
+  {
+    "id": "msg-7",
+    "conversationId": "110e8400-e29b-11d4-a716-446655440000",
+    "content": "It's been challenging at work, but I've been practicing the breathing exercises you taught me. They really help during stressful moments.",
+    "timestamp": "2023-10-22T10:30:00",
+    "isFromMe": false,
+    "messageType": "text",
+    "status": "read"
+  },
+  {
+    "id": "msg-8",
+    "conversationId": "110e8400-e29b-11d4-a716-446655440000",
+    "content": "That's excellent progress, Alice! How often are you practicing them?",
+    "timestamp": "2023-10-22T10:32:00",
+    "isFromMe": true,
+    "messageType": "text",
+    "status": "sent"
+  },
+  {
+    "id": "msg-9",
+    "conversationId": "3e7c3f6d-bdf5-46ae-8d90-171300f27ae2",
+    "content": "Good morning Bob! How did the mindfulness meditation go this week?",
+    "timestamp": "2023-10-22T11:00:00",
+    "isFromMe": true,
+    "messageType": "text",
+    "status": "read"
+  },
+  {
+    "id": "msg-10",
+    "conversationId": "3e7c3f6d-bdf5-46ae-8d90-171300f27ae2",
+    "content": "The mindfulness meditation has been challenging but I'm starting to see the benefits. Can we discuss this next session?",
+    "timestamp": "2023-10-22T11:45:00",
+    "isFromMe": false,
+    "messageType": "text",
+    "status": "read"
+  },
+  {
+    "id": "msg-11",
+    "conversationId": "3e7c3f6d-bdf5-46ae-8d90-171300f27ae2",
+    "content": "Absolutely! I'd love to hear about your experience. What specific challenges are you facing?",
+    "timestamp": "2023-10-22T11:47:00",
+    "isFromMe": true,
+    "messageType": "text",
+    "status": "sent"
+  },
+  {
+    "id": "msg-12",
+    "conversationId": "61c35085-72d7-42b4-8d62-738f700d4b92",
+    "content": "Hi Emily! How are you doing with the cognitive restructuring exercises?",
+    "timestamp": "2023-10-22T13:00:00",
+    "isFromMe": true,
+    "messageType": "text",
+    "status": "read"
+  },
+  {
+    "id": "msg-13",
+    "conversationId": "61c35085-72d7-42b4-8d62-738f700d4b92",
+    "content": "I had a breakthrough moment yesterday using the cognitive restructuring techniques. It's amazing how our thoughts affect our emotions.",
+    "timestamp": "2023-10-22T13:15:00",
+    "isFromMe": false,
+    "messageType": "text",
+    "status": "read"
+  },
+  {
+    "id": "msg-14",
+    "conversationId": "61c35085-72d7-42b4-8d62-738f700d4b92",
+    "content": "That's fantastic, Emily! Can you tell me more about what happened?",
+    "timestamp": "2023-10-22T13:17:00",
+    "isFromMe": true,
+    "messageType": "text",
+    "status": "sent"
+  },
+  {
+    "id": "msg-15",
+    "conversationId": "8f7b5db9-d935-4e42-8e05-1f1d0a3dfb97",
+    "content": "Hi Michael! How's your sleep been this week?",
+    "timestamp": "2023-10-22T14:30:00",
+    "isFromMe": true,
+    "messageType": "text",
+    "status": "read"
+  },
+  {
+    "id": "msg-16",
+    "conversationId": "8f7b5db9-d935-4e42-8e05-1f1d0a3dfb97",
+    "content": "The sleep hygiene tips you provided have improved my rest significantly. I'm feeling more energized during the day.",
+    "timestamp": "2023-10-22T15:00:00",
+    "isFromMe": false,
+    "messageType": "text",
+    "status": "read"
+  },
+  {
+    "id": "msg-17",
+    "conversationId": "8f7b5db9-d935-4e42-8e05-1f1d0a3dfb97",
+    "content": "That's wonderful progress! Which specific tips have been most helpful for you?",
+    "timestamp": "2023-10-22T15:02:00",
+    "isFromMe": true,
+    "messageType": "text",
+    "status": "sent"
+  },
+  {
+    "id": "msg-18",
+    "conversationId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "content": "Hi Sarah! How are the boundary-setting exercises going?",
+    "timestamp": "2023-10-22T16:00:00",
+    "isFromMe": true,
+    "messageType": "text",
+    "status": "read"
+  },
+  {
+    "id": "msg-19",
+    "conversationId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "content": "I'm struggling with the boundary-setting exercises. It's harder than I expected to say no to people.",
+    "timestamp": "2023-10-22T16:30:00",
+    "isFromMe": false,
+    "messageType": "text",
+    "status": "read"
+  },
+  {
+    "id": "msg-20",
+    "conversationId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "content": "That's completely normal, Sarah. Setting boundaries is challenging for many people. Let's work on this together in our next session.",
+    "timestamp": "2023-10-22T16:32:00",
+    "isFromMe": true,
+    "messageType": "text",
+    "status": "sent"
+  },
+  {
+    "id": "msg-21",
+    "conversationId": "b2c3d4e5-f6g7-8901-bcde-f23456789012",
+    "content": "Good afternoon David. How are you feeling about our trauma processing work?",
+    "timestamp": "2023-10-22T17:00:00",
+    "isFromMe": true,
+    "messageType": "text",
+    "status": "read"
+  },
+  {
+    "id": "msg-22",
+    "conversationId": "b2c3d4e5-f6g7-8901-bcde-f23456789012",
+    "content": "The trauma processing work we've been doing is intense but necessary. I'm grateful for your guidance through this.",
+    "timestamp": "2023-10-22T17:45:00",
+    "isFromMe": false,
+    "messageType": "text",
+    "status": "read"
+  },
+  {
+    "id": "msg-23",
+    "conversationId": "b2c3d4e5-f6g7-8901-bcde-f23456789012",
+    "content": "You're showing incredible courage, David. Remember to be gentle with yourself during this process.",
+    "timestamp": "2023-10-22T17:47:00",
+    "isFromMe": true,
+    "messageType": "text",
+    "status": "sent"
+  },
+  {
+    "id": "msg-24",
+    "conversationId": "c3d4e5f6-g7h8-9012-cdef-345678901234",
+    "content": "Hi Lisa! How has the emotional journaling been going?",
+    "timestamp": "2023-10-22T18:30:00",
+    "isFromMe": true,
+    "messageType": "text",
+    "status": "read"
+  },
+  {
+    "id": "msg-25",
+    "conversationId": "c3d4e5f6-g7h8-9012-cdef-345678901234",
+    "content": "I've been journaling about my emotions as you suggested. It's helping me understand my triggers better.",
+    "timestamp": "2023-10-22T19:00:00",
+    "isFromMe": false,
+    "messageType": "text",
+    "status": "read"
+  },
+  {
+    "id": "msg-26",
+    "conversationId": "c3d4e5f6-g7h8-9012-cdef-345678901234",
+    "content": "That's excellent progress, Lisa! Self-awareness is a crucial step in emotional regulation.",
+    "timestamp": "2023-10-22T19:02:00",
+    "isFromMe": true,
+    "messageType": "text",
+    "status": "sent"
+  }
+]

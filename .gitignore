@@ -1,0 +1,6 @@
+# Secrets & build artifacts
+metanoa-frontend/.env
+metanoa-frontend/.env.*
+metanoa-backend/.env
+metanoa-backend/.env.*
+metanoa-frontend/dist/ 

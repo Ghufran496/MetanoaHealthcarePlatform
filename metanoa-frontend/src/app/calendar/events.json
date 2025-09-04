@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "title": "John Doe - Dr. Sarah Johnson",
+    "description": "Weekly therapy session focusing on anxiety management techniques",
+    "startDate": "2025-07-15T10:00:00Z",
+    "endDate": "2025-07-15T11:00:00Z",
+    "color": "blue",
+    "client": {
+      "id": "1",
+      "name": "John Doe",
+      "picturePath": null
+    },
+    "therapist": {
+      "id": "2",
+      "name": "Dr. Sarah Johnson",
+      "picturePath": null
+    }
+  },
+  {
+    "id": 2,
+    "title": "Group Participants - Dr. Michael Chen",
+    "description": "Group session for anxiety support and peer sharing",
+    "startDate": "2025-07-15T14:00:00Z",
+    "endDate": "2025-07-15T15:30:00Z",
+    "color": "green",
+    "client": {
+      "id": "3",
+      "name": "Group Participants",
+      "picturePath": null
+    },
+    "therapist": {
+      "id": "2",
+      "name": "Dr. Michael Chen",
+      "picturePath": null
+    }
+  },
+  {
+    "id": 3,
+    "title": "New Patient - Dr. Sarah Johnson",
+    "description": "First session with new patient to assess needs",
+    "startDate": "2025-07-16T09:00:00Z",
+    "endDate": "2025-07-16T10:00:00Z",
+    "color": "purple",
+    "client": {
+      "id": "4",
+      "name": "New Patient",
+      "picturePath": null
+    },
+    "therapist": {
+      "id": "1",
+      "name": "Dr. Sarah Johnson",
+      "picturePath": null
+    }
+  },
+  {
+    "id": 4,
+    "title": "Emma Wilson - Dr. Michael Chen",
+    "description": "Progress review and treatment plan adjustment",
+    "startDate": "2025-07-17T11:00:00Z",
+    "endDate": "2025-07-17T12:00:00Z",
+    "color": "orange",
+    "client": {
+      "id": "5",
+      "name": "Emma Wilson",
+      "picturePath": null
+    },
+    "therapist": {
+      "id": "2",
+      "name": "Dr. Michael Chen",
+      "picturePath": null
+    }
+  },
+  {
+    "id": 5,
+    "title": "Smith Family - Dr. Sarah Johnson",
+    "description": "Family counseling session for communication improvement",
+    "startDate": "2025-07-18T16:00:00Z",
+    "endDate": "2025-07-18T17:30:00Z",
+    "color": "red",
+    "client": {
+      "id": "6",
+      "name": "Smith Family",
+      "picturePath": null
+    },
+    "therapist": {
+      "id": "1",
+      "name": "Dr. Sarah Johnson",
+      "picturePath": null
+    }
+  },
+  {
+    "id": 6,
+    "title": "Alex Brown - Dr. Michael Chen",
+    "description": "CBT session focusing on thought patterns and behaviors",
+    "startDate": "2025-07-20T13:00:00Z",
+    "endDate": "2025-07-20T14:00:00Z",
+    "color": "yellow",
+    "client": {
+      "id": "7",
+      "name": "Alex Brown",
+      "picturePath": null
+    },
+    "therapist": {
+      "id": "2",
+      "name": "Dr. Michael Chen",
+      "picturePath": null
+    }
+  },
+  {
+    "id": 7,
+    "title": "Workshop Participants - Dr. Sarah Johnson",
+    "description": "Intensive stress management workshop spanning multiple days",
+    "startDate": "2025-07-22T09:00:00Z",
+    "endDate": "2025-07-24T17:00:00Z",
+    "color": "blue",
+    "client": {
+      "id": "8",
+      "name": "Workshop Participants",
+      "picturePath": null
+    },
+    "therapist": {
+      "id": "1",
+      "name": "Dr. Sarah Johnson",
+      "picturePath": null
+    }
+  },
+  {
+    "id": 8,
+    "title": "New Client - Dr. Michael Chen",
+    "description": "Comprehensive psychological assessment",
+    "startDate": "2025-07-25T10:00:00Z",
+    "endDate": "2025-07-25T12:00:00Z",
+    "color": "green",
+    "client": {
+      "id": "9",
+      "name": "New Client",
+      "picturePath": null
+    },
+    "therapist": {
+      "id": "2",
+      "name": "Dr. Michael Chen",
+      "picturePath": null
+    }
+  },
+  {
+    "id": 9,
+    "title": "Case Review Team - Dr. Sarah Johnson",
+    "description": "Multidisciplinary team case discussion",
+    "startDate": "2025-07-28T14:00:00Z",
+    "endDate": "2025-07-28T15:00:00Z",
+    "color": "purple",
+    "client": {
+      "id": "10",
+      "name": "Case Review Team",
+      "picturePath": null
+    },
+    "therapist": {
+      "id": "1",
+      "name": "Dr. Sarah Johnson",
+      "picturePath": null
+    }
+  },
+  {
+    "id": 10,
+    "title": "Emergency Client - Dr. Michael Chen",
+    "description": "Urgent behavioral intervention session",
+    "startDate": "2025-07-30T16:00:00Z",
+    "endDate": "2025-07-30T17:00:00Z",
+    "color": "red",
+    "client": {
+      "id": "11",
+      "name": "Emergency Client",
+      "picturePath": null
+    },
+    "therapist": {
+      "id": "2",
+      "name": "Dr. Michael Chen",
+      "picturePath": null
+    }
+  }
+] 

@@ -1,0 +1,826 @@
+{
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "save_changes": "Save Changes",
+    "delete": "Delete",
+    "open_menu": "Open menu",
+    "back": "Back",
+    "try_again": "Try Again",
+    "retry": "Retry",
+    "error_prefix": "Error:",
+    "loading": "Loading...",
+    "creating": "Creating...",
+    "actions": "Actions"
+  },
+  "menu": {
+    "upgrade": "Upgrade to Pro",
+    "account": "Account",
+    "billing": "Billing",
+    "notifications": "Notifications",
+    "settings": "Settings",
+    "logout": "Log out",
+    "language": "Language",
+    "fontSize": "Font Size"
+  },
+  "user": {
+    "email": "Email"
+  },
+  "sidebar": {
+    "platform": "Platform",
+    "home": "Home",
+    "calendar": "Calendar",
+    "clients": "Clients",
+    "whatsapp": "WhatsApp",
+    "library": "Library",
+    "playground": "Playground",
+    "models": "Models",
+    "documentation": "Documentation",
+    "settings": "Settings",
+    "history": "History",
+    "starred": "Starred",
+    "genesis": "Genesis",
+    "explorer": "Explorer",
+    "quantum": "Quantum",
+    "introduction": "Introduction",
+    "get_started": "Get Started",
+    "tutorials": "Tutorials",
+    "changelog": "Changelog",
+    "general": "General",
+    "team": "Team",
+    "billing": "Billing",
+    "limits": "Limits",
+    "design_engineering": "Design Engineering",
+    "sales_marketing": "Sales & Marketing",
+    "travel": "Travel"
+  },
+  "teams": {
+    "title": "Clinics",
+    "add_team": "Add Clinic"
+  },
+  "projects": {
+    "title": "Projects",
+    "view_project": "View Project",
+    "share_project": "Share Project",
+    "delete_project": "Delete Project",
+    "more": "More"
+  },
+  "documents": {
+    "title": "Documents",
+    "open": "Open",
+    "share": "Share",
+    "delete": "Delete",
+    "more": "More"
+  },
+  "header": {
+    "documents": "Documents",
+    "github": "GitHub"
+  },
+  "login": {
+    "company_name": "Metanoa",
+    "title": "Login to your account",
+    "description": "Enter your email below to login to your account",
+    "email": "Email",
+    "email_placeholder": "m@example.com",
+    "password": "Password",
+    "forgot_password": "Forgot your password?",
+    "login_button": "Login",
+    "logging_in": "Logging in...",
+    "or_continue_with": "Or continue with",
+    "login_with_github": "Login with GitHub",
+    "no_account": "Don't have an account?",
+    "sign_up": "Sign up"
+  },
+  "clients": {
+    "title": "Clients",
+    "add_client": "Add Client",
+    "loading": "Loading clients...",
+    "error_loading": "Error loading clients",
+    "create_success": "Client created successfully!",
+    "creating": "Creating...",
+    "select_gender": "Select Gender",
+    "placeholders": {
+      "full_name": "Full Name",
+      "phone_number": "Phone Number",
+      "email_address": "Email Address"
+    },
+    "columns": {
+      "name": "Name",
+      "mrn": "MRN",
+      "age": "Age",
+      "dob": "Date of Birth",
+      "gender": "Gender",
+      "phone": "Phone",
+      "email": "Email",
+      "actions": "Actions",
+      "section_type": "Section Type",
+      "target": "Target",
+      "limit": "Limit"
+    },
+    "dialog": {
+      "placeholder_message": "Add client form will be implemented here",
+      "add_client": "Add Client"
+    },
+    "search": {
+      "placeholder": "Search",
+      "clear": "Clear search"
+    }
+  },
+  "table": {
+    "columns": {
+      "name": "Name",
+      "date": "Date",
+      "score": "Score",
+      "status": "Status",
+      "reviewer": "Reviewer",
+      "target": "Target"
+    },
+    "actions": {
+      "view": "View",
+      "edit": "Edit",
+      "duplicate": "Duplicate",
+      "delete": "Delete",
+      "header": "Actions"
+    },
+    "status": {
+      "done": "Done",
+      "completed": "Completed",
+      "in_progress": "In Progress",
+      "not_started": "Not Started",
+      "pending": "Pending"
+    },
+    "reviewer": {
+      "assign": "Assign reviewer"
+    },
+    "search_placeholder": "Search...",
+    "add_button": "+ Add",
+    "confirmations": {
+      "delete_goal": "Are you sure you want to delete this goal?",
+      "delete_item": "Are you sure you want to delete this item?"
+    }
+  },
+  "ai": {
+    "credits_required": "This goal is not available in the goal bank."
+  },
+  "delete": {
+    "confirmation": {
+      "title": "Are you absolutely sure?",
+      "description": "This action cannot be undone. This will permanently delete the selected item and remove it from our servers.",
+      "confirm": "Delete"
+    }
+  },
+  "assessments": {
+    "completed_title": "Completed Assessments",
+    "available_title": "Available Assessments",
+    "add_assessment": "Add Assessment",
+    "loading": "Loading assessments...",
+    "click_to_start": "Click to start this assessment",
+    "delete": {
+      "title": "Delete Assessment Response",
+      "description": "Are you sure you want to delete this assessment response? This action cannot be undone.",
+      "item_name": "assessment response"
+    },
+    "columns": {
+      "assessment_name": "Assessment Name",
+      "date": "Date",
+      "score": "Score"
+    },
+    "modal": {
+      "description": "View assessment details and start the assessment process.",
+      "title": "Assessment Title",
+      "description_label": "Description",
+      "status": "Status",
+      "start_assessment": "Start Assessment"
+    },
+    "cards": {
+      "speech_language": {
+        "title": "Speech and Language Evaluation",
+        "description": "Comprehensive assessment of speech, language, and communication skills."
+      },
+      "occupational": {
+        "title": "Occupational Therapy Assessment",
+        "description": "Evaluation of fine motor, sensory, and daily living skills."
+      },
+      "psychoeducational": {
+        "title": "Psychoeducational Assessment",
+        "description": "Assessment of cognitive, academic, and emotional functioning.\nThis is line two of the description.\nThis is line three of the description.\nThis is line four of the description.\nThis is line five of the description."
+      },
+      "physical": {
+        "title": "Physical Therapy Evaluation",
+        "description": "Assessment of gross motor skills, mobility, and physical development."
+      }
+    },
+    "status": {
+      "signed": "Signed",
+      "not_signed": "Not Signed",
+      "to_do": "To Do",
+      "draft": "Draft",
+      "done": "Done",
+      "completed": "Completed",
+      "pending": "Pending"
+    },
+    "report_title": "Assessment Report",
+    "complete_save_message": "Complete and save the assessment to generate report.",
+    "report_notes_placeholder": "Add your report notes here...",
+    "therapist_signature_placeholder": "Therapist signature",
+    "generate_report": "Generate Report",
+    "save_as_draft": "Save as Draft",
+    "save": "Save",
+    "sign_report": "Sign Report",
+    "save_assessment": "Save Assessment",
+    "assessment_form": "Assessment form"
+  },
+  "sessions": {
+    "title": "Sessions",
+    "add_session": "Add Session",
+    "edit_session": "Edit Session",
+    "loading": "Loading sessions...",
+    "delete": {
+      "title": "Delete Session?",
+      "description": "This action cannot be undone. This will permanently delete this session and remove it from our servers."
+    },
+    "columns": {
+      "session": "Sessions",
+      "date": "Date",
+      "therapist": "Therapist"
+    },
+    "dialog": {
+      "placeholder_message": "Add session form will be implemented here",
+      "add_session": "Add Session",
+      "update_session": "Update Session",
+      "updating": "Updating..."
+    },
+    "plan": {
+      "title": "Session Plan",
+      "placeholder": "Enter your session plan details here...",
+      "generate_from_goals": "Generate Plan from Goals",
+      "select_goals_placeholder": "Select one or more goals you want to address in this session and click on Generate Plan from Goals",
+      "generating": "Generating Plan from Goals..."
+    },
+    "notes": {
+      "title": "Session Notes",
+      "placeholder": "Enter your session notes here...",
+      "generate_notes": "Generate SOAP Notes",
+      "generating": "Generating..."
+    },
+    "goal_selection": {
+      "goals_to_cover": "Goals to Cover in This Session",
+      "selected_goals": "Selected Goals"
+    }
+  },
+  "client_detail": {
+    "tabs": {
+      "progress": "Progress",
+      "sessions": "Sessions",
+      "goals": "Goals",
+      "assessments": "Assessments",
+      "therapies": "Therapies",
+      "reports": "Reports",
+      "profile": "Profile",
+      "billing": "Billing"
+    },
+    "tab_content": {
+      "progress": "Progress content",
+      "sessions": "Sessions content",
+      "goals": "Goals content",
+      "reports": "Reports content",
+      "profile": "Profile content",
+      "billing": "Billing content"
+    },
+    "departments": {
+      "speech_language": "Speech and Language",
+      "ot": "OT",
+      "education": "Education",
+      "psychology": "Psychology"
+    },
+    "quarters": {
+      "q2": "Quarter 2",
+      "q3": "Quarter 3",
+      "q4": "Quarter 4"
+    },
+    "loading_assessments": "Loading assessment content..."
+  },
+  "charts": {
+    "total_visitors": "Total Visitors",
+    "total_visitors_description": "Total for the last 3 months",
+    "total_visitors_description_short": "Last 3 months",
+    "select_time_range": "Select a value",
+    "time_ranges": {
+      "last_3_months": "Last 3 months",
+      "last_30_days": "Last 30 days",
+      "last_7_days": "Last 7 days"
+    },
+    "cards": {
+      "total_revenue": {
+        "title": "Total Revenue",
+        "trending": "Trending up this month",
+        "footer": "Visitors for the last 6 months"
+      },
+      "new_customers": {
+        "title": "New Customers",
+        "trending": "Down 20% this period",
+        "footer": "Acquisition needs attention"
+      },
+      "active_accounts": {
+        "title": "Active Accounts",
+        "trending": "Strong user retention",
+        "footer": "Engagement exceed targets"
+      },
+      "growth_rate": {
+        "title": "Growth Rate",
+        "trending": "Steady performance increase",
+        "footer": "Meets growth projections"
+      }
+    }
+  },
+  "datatable": {
+    "no_results": "No results.",
+    "rows_selected": "{{selected}} of {{total}} row(s) selected.",
+    "rows_per_page": "Rows per page",
+    "page_info": "Page {{current}} of {{total}}",
+    "go_to_first_page": "Go to first page",
+    "go_to_previous_page": "Go to previous page",
+    "go_to_next_page": "Go to next page",
+    "go_to_last_page": "Go to last page",
+    "customize_columns": "Customize Columns",
+    "columns": "Columns",
+    "select_all": "Select all",
+    "select_row": "Select row"
+  },
+  "goals": {
+    "title": "Goals",
+    "add_goal": "Add Goal",
+    "loading": "Loading goals...",
+    "empty_state": "No goals found",
+    "generate_plan": "Generate Session Plan",
+    "select_goals": "Select Goals",
+    "no_selected_goals": "No goals selected",
+    "see_all_goals": "See all goals",
+    "no_goals_selected": "Please select at least one goal",
+    "no_goals_available": "No goals available",
+    "progress": "Goal Progress",
+    "duplicate_success": "Goal duplicated successfully",
+    "duplicate_error": "Failed to duplicate goal",
+    "description": {
+      "subtitle": "Add review scores and track progress"
+    },
+    "labels": {
+      "weight": "Weight:",
+      "baseline_gas": "Baseline GAS:",
+      "target_gas": "Target GAS:",
+      "actual_gas": "Actual GAS:",
+      "combined_score": "Combined Score",
+      "gas_scales": {
+        "baseline": "Baseline GAS",
+        "target": "Target GAS"
+      },
+      "importance": {
+        "title": "Importance",
+        "not_important": "Not important",
+        "somewhat_important": "Somewhat important",
+        "important": "Important",
+        "very_important": "Very important"
+      },
+      "difficulty": {
+        "title": "Difficulty",
+        "very_easy": "Very easy",
+        "easy": "Easy",
+        "moderate": "Moderate",
+        "difficult": "Difficult"
+      },
+      "assessment_date": "Select assessment date",
+      "gas_scale": {
+        "much_less_than_expected": "Much less than expected",
+        "less_than_expected": "Less than expected",
+        "expected_level": "Expected level",
+        "more_than_expected": "More than expected",
+        "much_more_than_expected": "Much more than expected",
+        "assessment_date_label": "Assessment Date"
+      }
+    },
+    "setup": {
+      "title": "Set up the goal parameters and start tracking progress",
+      "client_goal": "Enter the client's goal here...",
+      "smart_goal": "Enter the SMART goal here...",
+      "section_title": "Goals",
+      "parameters_title": "Setup Goal Parameters",
+      "parent_goal": "Parent Goal",
+      "smart_goal_title": "SMART Goal"
+    },
+    "review": {
+      "history": "Review History",
+      "type": "Review Type",
+      "date": "Review Date",
+      "baseline": "Baseline",
+      "target": "Target",
+      "actual": "Actual",
+      "comments": "Comments",
+      "add_score": "Add Review Score",
+      "add_comments": "Add comments about this review",
+      "add_comments_placeholder": "Add comments about this review...",
+      "add_summary_placeholder": "Add a summary of this completed goal...",
+      "types": {
+        "monthly": "Monthly",
+        "quarterly": "Quarterly",
+        "other": "Other"
+      }
+    },
+    "goal": {
+      "progress": "Goal Progress",
+      "summary": "Goal Summary",
+      "expected_level": "Expected Level",
+      "gas_scales": "GAS Scales",
+      "status": {
+        "completed": "Completed Goal",
+        "ongoing": "Ongoing Goal",
+        "draft": "Draft Goal"
+      },
+      "setup": {
+        "title": "Set up the goal parameters and start tracking progress",
+        "client_goal": "Enter the client's goal here...",
+        "smart_goal": "Enter the SMART goal here...",
+        "section_title": "Goals",
+        "parameters_title": "Setup Goal Parameters",
+        "parent_goal": "Parent Goal",
+        "smart_goal_title": "SMART Goal"
+      },
+      "description": {
+        "subtitle": "Add review scores and track progress",
+        "overview": "Goal Overview",
+        "progress_analysis": "Progress Analysis"
+      }
+    },
+    "buttons": {
+      "save": "Save",
+      "saving": "Saving...",
+      "generate_summary": "Generate Summary",
+      "generating": "Generating...",
+      "start_goal": "Start Goal",
+      "starting": "Starting..."
+    },
+    "actions": {
+      "complete_goal": "Complete Goal",
+      "completing": "Completing...",
+      "adding": "Adding..."
+    },
+    "errors": {
+      "failed_to_start_goal": "Failed to Start Goal",
+      "failed_to_start_goal_lower": "Failed to start goal",
+      "generic_start_goal": "An error occurred while starting the goal",
+      "failed_to_fetch_goals": "Failed to fetch goals"
+    },
+    "messages": {
+      "goal_summary_saved": "Goal Summary Saved",
+      "goal_summary_saved_description": "The goal summary has been successfully saved.",
+      "summary_generated": "Summary Generated",
+      "summary_generated_description": "AI has generated a summary for this goal.",
+      "failed_to_generate_summary": "Failed to Generate Summary",
+      "failed_to_generate_summary_description": "An error occurred while generating the summary",
+      "failed_to_save_summary": "Failed to Save Summary",
+      "failed_to_save_summary_description": "An error occurred while saving the goal summary"
+    },
+    "toasts": {
+      "goal_completed": "Goal Completed",
+      "goal_completed_description": "The goal has been successfully marked as completed.",
+      "failed_to_complete_goal": "Failed to Complete Goal",
+      "failed_to_complete_goal_description": "An error occurred while completing the goal",
+      "review_score_added": "Review Score Added",
+      "review_score_added_description": "Successfully added {{reviewType}} review with GAS score {{actualGas}}",
+      "failed_to_add_review": "Failed to Add Review",
+      "failed_to_add_review_description": "An error occurred while adding the review",
+      "failed_to_delete_review": "Failed to Delete Review",
+      "failed_to_delete_review_description": "An error occurred while deleting the review",
+      "review_deleted": "Review Deleted",
+      "review_deleted_description": "The review has been successfully deleted"
+    },
+    "dialogs": {
+      "complete_goal": {
+        "title": "Complete Goal?",
+        "description": "This will mark the goal as completed. You won't be able to add review scores to the completed goal.",
+        "confirm": "Complete Goal"
+      },
+      "delete_review": {
+        "title": "Delete review?",
+        "description": "This will remove the review from the revision history."
+      }
+    },
+    "status": {
+      "ongoing_goal": "Ongoing Goal",
+      "draft": "Draft",
+      "ongoing": "Ongoing",
+      "completed": "Completed"
+    },
+    "chart": {
+      "goal_progress": "Goal Progress",
+      "baseline": "Baseline"
+    },
+    "goalProgress": {
+      "title": "Goals Progress",
+      "tabs": {
+        "ongoing": "Ongoing",
+        "completed": "Completed"
+      },
+      "loading": "Loading departments...",
+      "error": "Error loading departments: {{error}}",
+      "noGoals": "No {{tab}} goals found.",
+      "target": "Target",
+      "loading_goals": "Loading goals...",
+      "error_loading_departments": "Error loading departments: {{error}}"
+    },
+    "dialog": {
+      "generate_plan_title": "Generate Plan from Goals",
+      "generate_plan_description": "Select goals to generate a session plan"
+    }
+  },
+  "ui": {
+    "pagination": {
+      "go_to_previous_page": "Go to previous page",
+      "go_to_next_page": "Go to next page",
+      "more_pages": "More pages"
+    },
+    "carousel": {
+      "previous_slide": "Previous slide",
+      "next_slide": "Next slide"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "sheet": {
+      "close": "Close"
+    },
+    "command": {
+      "title": "Command Palette",
+      "description": "Search for a command to run..."
+    },
+    "sidebar": {
+      "toggle": "Toggle Sidebar"
+    },
+    "breadcrumb": {
+      "more": "More"
+    }
+  },
+  "workspaces": {
+    "title": "Workspaces",
+    "create_new": "Create New Workspace",
+    "create": "Create Workspace",
+    "search_placeholder": "Search workspaces...",
+    "no_forms": "No forms yet",
+    "form_count": "{{count}} form{{count, plural, one {} other {s}}}",
+    "no_results": {
+      "title": "No workspaces found",
+      "description": "No workspaces match \"{{query}}\". Try adjusting your search terms."
+    },
+    "empty": {
+      "title": "No workspaces yet",
+      "description": "Create your first workspace to start organizing your forms and projects."
+    },
+    "rename": "Rename",
+    "rename_title": "Rename workspace",
+    "name_label": "Workspace name",
+    "name_placeholder": "Enter workspace name...",
+    "delete": {
+      "title": "Delete workspace",
+      "description": "Are you sure you want to delete the workspace \"{{name}}\"? This action cannot be undone and will permanently delete all forms and data within this workspace.",
+      "confirm": "Delete Workspace"
+    }
+  },
+  "appointments": {
+    "title": "Appointments",
+    "subtitle": "Appointments for the day",
+    "pick_a_date": "Pick a date",
+    "loading": "Loading patients...",
+    "error": "Error:",
+    "table": {
+      "caption": "A list of patients",
+      "name": "Name",
+      "mrn": "MRN",
+      "age": "Age",
+      "time": "Appointment Time"
+    }
+  },
+  "breadcrumb": {
+    "home": "Home",
+    "calendar": "Calendar",
+    "clients": "Clients",
+    "whatsapp": "WhatsApp",
+    "library": "Library",
+    "documents": "Documents"
+  },
+  "tiptap": {
+    "toolbar": {
+      "undo": "Undo",
+      "redo": "Redo",
+      "bold": "Bold",
+      "italic": "Italic",
+      "strike": "Strike",
+      "underline": "Underline",
+      "code": "Code",
+      "superscript": "Superscript",
+      "subscript": "Subscript",
+      "heading": "Heading",
+      "paragraph": "Paragraph",
+      "bullet_list": "Bullet List",
+      "ordered_list": "Numbered List",
+      "task_list": "Task List",
+      "blockquote": "Quote",
+      "code_block": "Code Block",
+      "text_align": {
+        "left": "Align Left",
+        "center": "Align Center",
+        "right": "Align Right",
+        "justify": "Justify"
+      },
+      "highlight": "Highlight",
+      "remove_highlight": "Remove highlight",
+      "highlight_colors": "Highlight colors",
+      "link": "Link",
+      "paste_link": "Paste a link...",
+      "apply_link": "Apply link",
+      "open_link": "Open in new window",
+      "remove_link": "Remove link",
+      "more": "More"
+    },
+    "placeholder": {
+      "default": "Start typing...",
+      "assessment_report": "Add your report notes here..."
+    }
+  },
+  "clientProfile": {
+    "loading": "Loading profile...",
+    "tabs": {
+      "overview": "Overview",
+      "history": "History",
+      "dashboard": "Dashboard"
+    },
+    "cards": {
+      "iLikeItWhen": "I like it when",
+      "iLearnBestWhen": "I learn best when",
+      "iDontLikeItWhen": "I don't like it when",
+      "additionalInformation": "Additional Information"
+    },
+    "overview": {
+      "contactInformation": "Contact Information",
+      "bio": "Bio",
+      "age": "Age",
+      "editOverview": "Edit Overview"
+    },
+    "history": {
+      "title": "History",
+      "addEntry": "Add Entry",
+      "loading": "Loading history...",
+      "error": "Error: {{error}}",
+      "columns": {
+        "name": "Name",
+        "lastUpdated": "Last Updated"
+      }
+    },
+    "dashboard": {
+      "card2": "Card 2",
+      "placeholder": "Placeholder for future content",
+      "performanceMetrics": "Performance Metrics",
+      "recentActivity": "Recent Activity",
+      "goalsProgress": "Goals Progress",
+      "sessionHistory": "Session History",
+      "assessmentData": "Assessment Data",
+      "quickActions": "Quick Actions",
+      "notifications": "Notifications",
+      "resources": "Resources",
+      "settings": "Settings",
+      "descriptions": {
+        "performanceMetrics": "Key performance indicators and statistics",
+        "recentActivity": "Latest client interactions and updates",
+        "goalsProgress": "Client goal completion status",
+        "sessionHistory": "Recent therapy sessions and notes",
+        "assessmentData": "Client assessment results and trends",
+        "quickActions": "Common tasks and shortcuts",
+        "notifications": "Important alerts and reminders",
+        "resources": "Helpful tools and references",
+        "settings": "Configuration and preferences"
+      }
+    },
+    "goalProgress": {
+      "title": "Goals Progress",
+      "tabs": {
+        "ongoing": "Ongoing",
+        "completed": "Completed"
+      },
+      "loading": "Loading departments...",
+      "error": "Error loading departments: {{error}}",
+      "noGoals": "No {{tab}} goals found.",
+      "target": "Target"
+    }
+  },
+  "dateFormats": {
+    "long": "MMMM do, yyyy",
+    "medium": "MMM dd, yyyy",
+    "short": "MM/dd/yyyy",
+    "table": "MMM dd, yyyy",
+    "input": "yyyy-MM-dd"
+  },
+  "calendar": {
+    "views": {
+      "day": "Day",
+      "week": "Week", 
+      "month": "Month",
+      "agenda": "Agenda",
+      "year": "Year"
+    },
+    "actions": {
+      "schedule_session": "Schedule Session",
+      "create_event": "Create Event",
+      "edit_event": "Edit Event",
+      "close": "Close",
+      "cancel": "Cancel"
+    },
+    "navigation": {
+      "today": "Today",
+      "previous": "Previous",
+      "next": "Next",
+      "all_users": "All Users"
+    },
+    "labels": {
+      "events": "events",
+      "more": "more",
+      "time": "Time",
+      "client": "Client", 
+      "therapist": "Therapist",
+      "duration": "Duration",
+      "start": "Start",
+      "end": "End"
+    },
+    "weekdays": {
+      "sun": "Sun",
+      "mon": "Mon",
+      "tue": "Tue",
+      "wed": "Wed",
+      "thu": "Thu",
+      "fri": "Fri",
+      "sat": "Sat"
+    },
+    "messages": {
+      "no_events": "No events scheduled for the selected month",
+      "happening_now": "Happening now",
+      "no_appointments": "No appointments or consultations at the moment",
+      "year_view_coming_soon": "Year view implementation coming soon...",
+      "events_count": "Events count:"
+    },
+    "validation": {
+      "date_required": "Date is required",
+      "start_time_required": "Start time is required", 
+      "end_time_required": "End time is required",
+      "client_required": "Client is required",
+      "therapist_required": "Therapist is required",
+      "end_time_after_start": "End time must be after start time",
+      "invalid_time_format": "Invalid time format"
+    },
+    "form": {
+      "labels": {
+        "client": "Client",
+        "therapist": "Therapist",
+        "date": "Date",
+        "start_time": "Start Time",
+        "end_time": "End Time",
+        "duration": "Duration"
+      },
+      "placeholders": {
+        "search_clients": "Search clients...",
+        "search_therapists": "Search therapists...",
+        "select_start_time": "Select start time"
+      },
+      "messages": {
+        "duration_select_start": "Duration: Select start time",
+        "duration_format": "Duration: {{duration}}"
+      }
+    },
+    "date_formatting": {
+      "months": {
+        "january": "January",
+        "february": "February",
+        "march": "March",
+        "april": "April",
+        "may": "May",
+        "june": "June",
+        "july": "July",
+        "august": "August",
+        "september": "September",
+        "october": "October",
+        "november": "November",
+        "december": "December"
+      },
+      "month_abbreviations": {
+        "jan": "Jan",
+        "feb": "Feb",
+        "mar": "Mar",
+        "apr": "Apr",
+        "may": "May",
+        "jun": "Jun",
+        "jul": "Jul",
+        "aug": "Aug",
+        "sep": "Sep",
+        "oct": "Oct",
+        "nov": "Nov",
+        "dec": "Dec"
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+# Ignore common noisy or generated directories
+node_modules/
+**/node_modules/
+**/dist/
+**/build/
+**/.next/
+**/coverage/
+**/.turbo/
+**/.cache/
+**/.vite/
+**/.parcel-cache/
+**/public/
+
+# Ignore lockfiles and maps
+**/*.lock
+**/*.map
+
+# Ignore images and binaries
+**/*.png
+**/*.jpg
+**/*.jpeg
+**/*.gif
+**/*.svg
+**/*.webp
+**/*.ico
+**/*.pdf
+
+# Ignore SQL dumps and migrations if desired
+metanoa-backend/dump.sql
+metanoa-backend/supabase/ 

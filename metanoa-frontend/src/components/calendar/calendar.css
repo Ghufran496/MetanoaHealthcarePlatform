@@ -1,0 +1,8 @@
+/* Calendar Styles */
+.calendar-container {
+  @apply relative;
+}
+
+.calendar-header-responsive {
+  @apply flex flex-col;
+} 

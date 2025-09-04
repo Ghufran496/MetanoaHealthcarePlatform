@@ -1,0 +1,220 @@
+{
+  "profile": {
+    "displayName": "Anshan Haso",
+    "age": "8 years old",
+    "bio": "A bright and imaginative child who faces challenges with task complexity and requires 1:1 support for most activities. Struggles with communication when dismissed and needs simplified instructions. Shows difficulty with sudden changes and requires adult mediation for social interactions. Benefits from physical activity to regulate energy before structured learning time.",
+    "avatarUrl": "/studient-profile-pic.jpg",
+    "contact": {
+      "email": "anshan@gmail.com",
+      "phone": "(+1-876) 8654 239 581",
+      "address": "123 5th Ave, New York, NY 10001, USA",
+      "website": "https://shadcnuikit.com"
+    }
+  },
+  "cards": {
+    "row2": {
+      "left": {
+        "items": [
+          {
+            "emoji": "🧱",
+            "label": "LEGO:",
+            "labelColor": "text-gray-900",
+            "description": "Needs 1:1 support while building it. Prioritizes building the characters first."
+          },
+          {
+            "emoji": "🥷",
+            "label": "Ninja:",
+            "labelColor": "text-gray-900",
+            "description": "Likes to pretend he is the highest level Ninja and likes to use the playdeck as his Ninja Course."
+          },
+          {
+            "emoji": "🏎️",
+            "label": "F1 Racing:",
+            "labelColor": "text-gray-900",
+            "description": "Likes to talk about F1 updates: drivers, fastest cars, winners, etc."
+          },
+          {
+            "emoji": "🐾",
+            "label": "Companion:",
+            "labelColor": "text-gray-900",
+            "description": "I like him because he is cute, furry and cuddly."
+          },
+          {
+            "emoji": "👑",
+            "label": "Leadership:",
+            "labelColor": "text-gray-900",
+            "description": "I like to earn house points for my House to win. I want to be a House Captain someday."
+          }
+        ]
+      },
+      "right": {
+        "items": [
+          {
+            "emoji": "⚡",
+            "description": "I find activities tricky and I would need a 1:1 support to make me feel assured that it is easy and doable."
+          },
+          {
+            "emoji": "✨",
+            "description": "I have a strong imaginative mind that shows when I create a game that I like to be in control with."
+          },
+          {
+            "emoji": "🏃",
+            "description": "I enjoy physical activities and will need to release this energy before morning carpet time as this will help me regulate."
+          },
+          {
+            "emoji": "🧘",
+            "description": "I might ask for a Low Arrousal morning depends on what my body feels after my Body Scanning and Zones of Regulation checking."
+          },
+          {
+            "emoji": "🏠",
+            "description": "I like earning my house points through topic works and sensible choices."
+          },
+          {
+            "emoji": "🎮",
+            "description": "I like having play time with xxxx, however, we will both need an adult to join us and supervise our playtime together."
+          },
+          {
+            "emoji": "😌",
+            "description": "After PE or swimming I need a cool down time in a quiet space."
+          }
+        ]
+      }
+    },
+    "row3": {
+      "left": {
+        "items": [
+          {
+            "emoji": "😤",
+            "description": "I try to communicate and I get dismissed or denied."
+          },
+          {
+            "emoji": "😰",
+            "description": "Tasks are not simplified for my level. I might just avoid it by going outside the class."
+          },
+          {
+            "emoji": "😡",
+            "description": "I get compared to someone else. I need an adult to mediate the conversation so I can regulate myself instead of going physical."
+          },
+          {
+            "emoji": "😒",
+            "description": "My 1:1 support tails me around while asking for demands."
+          },
+          {
+            "emoji": "😞",
+            "description": "I immediately hear the word \"No\" it would help me if I hear when I am able to get what I need/want as it will help me condition my expectations."
+          },
+          {
+            "emoji": "😨",
+            "description": "There are sudden changes from things I was already expecting."
+          },
+          {
+            "emoji": "😔",
+            "description": "My 1:1 support spends more attention to other children."
+          },
+          {
+            "emoji": "😟",
+            "description": "My reward takes longer time to be given when I really tried my best."
+          },
+          {
+            "emoji": "😢",
+            "description": "I lose or gets defeated on games."
+          }
+        ]
+      },
+      "right": {
+        "items": [
+          {
+            "emoji": "🚌",
+            "description": "School Trips: He gets too much excitement he might show too many movements or loud noises."
+          },
+          {
+            "emoji": "👤",
+            "description": "One Voice, One Adult: He gets too overwhelmed when there are too many people Positively Handling him. Change of face works when 1:1 support becomes a trigger."
+          },
+          {
+            "emoji": "🍎",
+            "description": "Early Snack: He might ask to have few of his snacks during carpet time as it helps him focus and listen."
+          },
+          {
+            "emoji": "🏫",
+            "description": "Out of school support: He gets additional learning and OT support from TDCC. Same targets can be incorporated in school with his 1:1 support."
+          },
+          {
+            "emoji": "🤝",
+            "description": "1:1 Support: xxxxxx works with xxxxxto support his learning and sensory needs."
+          },
+          {
+            "emoji": "💻",
+            "description": "Digital Learning: Digital learning works with xxxx. It helps him express his ideas easily and finds it fun to use."
+          }
+        ]
+      }
+    }
+  },
+  "goals": {
+    "ongoing": [
+      {
+        "id": "1",
+        "title": "Articulation - /r/ sound production",
+        "departmentId": 1,
+        "departmentName": "Speech Therapy",
+        "gasScore": 48,
+        "targetScore": 50,
+        "minScore": 30,
+        "maxScore": 70,
+        "timeline": 3,
+        "lastUpdated": "2 days ago"
+      },
+      {
+        "id": "2",
+        "title": "Social communication in group settings",
+        "departmentId": 1,
+        "departmentName": "Speech Therapy",
+        "gasScore": 45,
+        "targetScore": 50,
+        "minScore": 30,
+        "maxScore": 70,
+        "timeline": 4,
+        "lastUpdated": "1 week ago"
+      },
+      {
+        "id": "3",
+        "title": "Narrative storytelling skills",
+        "departmentId": 1,
+        "departmentName": "Speech Therapy",
+        "gasScore": 62,
+        "targetScore": 50,
+        "minScore": 30,
+        "maxScore": 70,
+        "timeline": 2,
+        "lastUpdated": "3 days ago"
+      }
+    ],
+    "completed": [
+      {
+        "id": "4",
+        "title": "Basic communication skills",
+        "departmentId": 1,
+        "departmentName": "Speech Therapy",
+        "gasScore": 65,
+        "targetScore": 50,
+        "minScore": 30,
+        "maxScore": 70,
+        "timeline": 6,
+        "lastUpdated": "1 month ago"
+      },
+      {
+        "id": "5",
+        "title": "Fine motor coordination",
+        "departmentId": 2,
+        "departmentName": "Occupational Therapy",
+        "gasScore": 58,
+        "targetScore": 50,
+        "minScore": 30,
+        "maxScore": 70,
+        "timeline": 5,
+        "lastUpdated": "2 weeks ago"
+      }
+    ]
+  }
+}

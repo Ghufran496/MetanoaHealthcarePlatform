@@ -1,0 +1,54 @@
+{
+  "goals": [
+    {
+      "id": "goal-1",
+      "title": "Child will identify 10 letter sounds with 80% accuracy",
+      "identifiedNeed": "Difficulty recognising letter sounds",
+      "strategies": "Multi-sensory phonics program, home support",
+      "domain": ["Literacy", "EYFS", "AERO"],
+      "reasoning": "The goal directly addresses the identified need for recognizing letter sounds by setting a specific target for identifying 10 letter sounds with 80% accuracy."
+    },
+    {
+      "id": "goal-2",
+      "title": "Say sounds associated with up to 15 letters",
+      "identifiedNeed": "Limited letter sound knowledge",
+      "strategies": "Multi-sensory phonics program, home support",
+      "domain": ["English Language Arts", "AERO"],
+      "reasoning": "This goal specifically targets the limited knowledge of letter sounds by aiming for the child to say sounds associated with up to 15 letters, which directly aligns with the assessment input."
+    }
+  ],
+  "assessmentGoals": [
+    {
+      "id": "assessment-1",
+      "title": "Improve social interaction skills with peers",
+      "identifiedNeed": "Limited peer engagement",
+      "strategies": "Structured play activities, social skills groups",
+      "domain": ["Social Development", "EYFS"],
+      "reasoning": "Based on assessment showing limited peer interaction during group activities."
+    },
+    {
+      "id": "assessment-2",
+      "title": "Develop fine motor skills for writing",
+      "identifiedNeed": "Poor pencil grip and control",
+      "strategies": "Hand strengthening exercises, writing practice",
+      "domain": ["Physical Development", "EYFS"],
+      "reasoning": "Assessment indicates difficulty with pencil control and letter formation."
+    },
+    {
+      "id": "assessment-3",
+      "title": "Enhance number recognition and counting",
+      "identifiedNeed": "Difficulty with number concepts",
+      "strategies": "Hands-on math activities, visual aids",
+      "domain": ["Mathematics", "EYFS", "AERO"],
+      "reasoning": "Assessment shows gaps in basic number recognition and counting skills."
+    },
+    {
+      "id": "assessment-4",
+      "title": "Improve attention and focus during activities with comprehensive behavioral support and structured learning environments to enhance overall classroom engagement and academic performance",
+      "identifiedNeed": "Short attention span",
+      "strategies": "Structured routines, visual timers, breaks",
+      "domain": ["Learning Skills", "EYFS"],
+      "reasoning": "Assessment indicates difficulty maintaining focus during classroom activities."
+    }
+  ]
+} 

@@ -1,0 +1,1124 @@
+{
+  "type": "doc",
+  "content": [
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1,
+        "id": "ot-assessment-header"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "OCCUPATIONAL THERAPY ASSESSMENT (5-18 YEARS)"
+        }
+      ],
+      "id": "ot-assessment-header"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1,
+        "id": "fine-motor-skills-section"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "1. FINE MOTOR SKILLS"
+        }
+      ],
+      "id": "fine-motor-skills-section"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "hand-strength-field",
+        "type": "longAnswer",
+        "label": "Hand Strength:",
+        "placeholder": "Please refer to OT Student Assessment Book and enter details",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "hand-strength-field"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "id": "in-hand-manipulation-subsection"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "In-Hand Manipulation:"
+        }
+      ],
+      "id": "in-hand-manipulation-subsection"
+    },
+    {
+      "type": "unifiedFormField",
+      "attrs": {
+        "id": "pick-up-coins-field",
+        "type": "multiple-choice",
+        "label": "Pick up 5 coins into palm without dropping:",
+        "options": [
+          "Y",
+          "N"
+        ],
+        "selectedValue": "",
+        "selectedValues": [],
+        "placeholder": "",
+        "required": false,
+        "allowOther": false,
+        "otherValue": "",
+        "hidden": false
+      },
+      "id": "pick-up-coins-field"
+    },
+    {
+      "type": "unifiedFormField",
+      "attrs": {
+        "id": "move-coins-field",
+        "type": "multiple-choice",
+        "label": "Move coins from palm back to fingers:",
+        "options": [
+          "Y",
+          "N"
+        ],
+        "selectedValue": "",
+        "selectedValues": [],
+        "placeholder": "",
+        "required": false,
+        "allowOther": false,
+        "otherValue": "",
+        "hidden": false
+      },
+      "id": "move-coins-field"
+    },
+    {
+      "type": "unifiedFormField",
+      "attrs": {
+        "id": "thread-beads-field",
+        "type": "multiple-choice",
+        "label": "Threads 5 beads onto a lace:",
+        "options": [
+          "Y",
+          "N"
+        ],
+        "selectedValue": "",
+        "selectedValues": [],
+        "placeholder": "",
+        "required": false,
+        "allowOther": false,
+        "otherValue": "",
+        "hidden": false
+      },
+      "id": "thread-beads-field"
+    },
+    {
+      "type": "unifiedFormField",
+      "attrs": {
+        "id": "insert-coins-field",
+        "type": "multiple-choice",
+        "label": "Insert 5 coins via slot into money box:",
+        "options": [
+          "Y",
+          "N"
+        ],
+        "selectedValue": "",
+        "selectedValues": [],
+        "placeholder": "",
+        "required": false,
+        "allowOther": false,
+        "otherValue": "",
+        "hidden": false
+      },
+      "id": "insert-coins-field"
+    },
+    {
+      "type": "unifiedFormField",
+      "attrs": {
+        "id": "move-pencil-field",
+        "type": "multiple-choice",
+        "label": "Moves pencil with one hand from writing to erasing position:",
+        "options": [
+          "Y",
+          "N"
+        ],
+        "selectedValue": "",
+        "selectedValues": [],
+        "placeholder": "",
+        "required": false,
+        "allowOther": false,
+        "otherValue": "",
+        "hidden": false
+      },
+      "id": "move-pencil-field"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "in-hand-manipulation-notes-field",
+        "type": "longAnswer",
+        "label": "Notes:",
+        "placeholder": "Enter additional notes about in-hand manipulation",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "in-hand-manipulation-notes-field"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "manual-dexterity-field",
+        "type": "longAnswer",
+        "label": "Manual Dexterity:",
+        "placeholder": "Enter details about manual dexterity",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "manual-dexterity-field"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 2,
+        "id": "pre-hension-subsection"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Prehension/Pre-Writing Skills (Pencil Grasp/Dominance):"
+        }
+      ],
+      "id": "pre-hension-subsection"
+    },
+    {
+      "type": "unifiedFormField",
+      "attrs": {
+        "id": "writing-hand-field",
+        "type": "multiple-choice",
+        "label": "Writing Hand:",
+        "options": [
+          "Right",
+          "Left"
+        ],
+        "selectedValue": "",
+        "selectedValues": [],
+        "placeholder": "",
+        "required": false,
+        "allowOther": false,
+        "otherValue": "",
+        "hidden": false
+      },
+      "id": "writing-hand-field"
+    },
+    {
+      "type": "unifiedFormField",
+      "attrs": {
+        "id": "write-first-name-field",
+        "type": "multiple-choice",
+        "label": "Able to write first name:",
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "selectedValue": "",
+        "selectedValues": [],
+        "placeholder": "",
+        "required": false,
+        "allowOther": false,
+        "otherValue": "",
+        "hidden": false
+      },
+      "id": "write-first-name-field"
+    },
+    {
+      "type": "unifiedFormField",
+      "attrs": {
+        "id": "write-last-name-field",
+        "type": "multiple-choice",
+        "label": "Able to write last name:",
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "selectedValue": "",
+        "selectedValues": [],
+        "placeholder": "",
+        "required": false,
+        "allowOther": false,
+        "otherValue": "",
+        "hidden": false
+      },
+      "id": "write-last-name-field"
+    },
+    {
+      "type": "unifiedFormField",
+      "attrs": {
+        "id": "pencil-grasp-field",
+        "type": "multiple-choice",
+        "label": "Pencil Grasp:",
+        "options": [
+          "Tripod",
+          "Tripod, closed web space",
+          "Lateral tripod grip",
+          "Palmar grasp",
+          "Pronated",
+          "Quadripod",
+          "5 finger",
+          "Thumb tuck",
+          "Thumb wrap",
+          "Other"
+        ],
+        "selectedValue": "",
+        "selectedValues": [],
+        "placeholder": "",
+        "required": false,
+        "allowOther": true,
+        "otherValue": "",
+        "hidden": false
+      },
+      "id": "pencil-grasp-field"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "pencil-grasp-comments-field",
+        "type": "longAnswer",
+        "label": "Other/Comments:",
+        "placeholder": "Enter additional comments about pencil grasp",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "pencil-grasp-comments-field"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "handwriting-field",
+        "type": "longAnswer",
+        "label": "Handwriting (legibility, letter formation, pressure, control, spacing, sizing, speed):",
+        "placeholder": "Enter details about handwriting skills",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "handwriting-field"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "scissors-field",
+        "type": "longAnswer",
+        "label": "Scissors:",
+        "placeholder": "Enter details about scissor skills",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "scissors-field"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "motor-control-field",
+        "type": "longAnswer",
+        "label": "Motor Control/Precision/Colouring/Copying:",
+        "placeholder": "Enter details about motor control and precision skills",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "motor-control-field"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1,
+        "id": "visual-perception-section"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "2. VISUAL PERCEPTION"
+        }
+      ],
+      "id": "visual-perception-section"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "visual-localization-field",
+        "type": "longAnswer",
+        "label": "Visual Localization:",
+        "placeholder": "Enter details about visual localization",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "visual-localization-field"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "visual-tracking-field",
+        "type": "longAnswer",
+        "label": "Visual Tracking:",
+        "placeholder": "Enter details about visual tracking",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "visual-tracking-field"
+    },
+    {
+      "type": "unifiedFormField",
+      "attrs": {
+        "id": "follow-object-field",
+        "type": "multiple-choice",
+        "label": "Able to follow an object with eyes?",
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "selectedValue": "",
+        "selectedValues": [],
+        "placeholder": "",
+        "required": false,
+        "allowOther": false,
+        "otherValue": "",
+        "hidden": false
+      },
+      "id": "follow-object-field"
+    },
+    {
+      "type": "unifiedFormField",
+      "attrs": {
+        "id": "left-right-tracking-field",
+        "type": "multiple-choice",
+        "label": "Left and right tracking:",
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "selectedValue": "",
+        "selectedValues": [],
+        "placeholder": "",
+        "required": false,
+        "allowOther": false,
+        "otherValue": "",
+        "hidden": false
+      },
+      "id": "left-right-tracking-field"
+    },
+    {
+      "type": "unifiedFormField",
+      "attrs": {
+        "id": "up-down-tracking-field",
+        "type": "multiple-choice",
+        "label": "Up and down tracking:",
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "selectedValue": "",
+        "selectedValues": [],
+        "placeholder": "",
+        "required": false,
+        "allowOther": false,
+        "otherValue": "",
+        "hidden": false
+      },
+      "id": "up-down-tracking-field"
+    },
+    {
+      "type": "unifiedFormField",
+      "attrs": {
+        "id": "copy-letters-field",
+        "type": "multiple-choice",
+        "label": "Able to copy letters from letter board to paper?",
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "selectedValue": "",
+        "selectedValues": [],
+        "placeholder": "",
+        "required": false,
+        "allowOther": false,
+        "otherValue": "",
+        "hidden": false
+      },
+      "id": "copy-letters-field"
+    },
+    {
+      "type": "unifiedFormField",
+      "attrs": {
+        "id": "object-convergence-field",
+        "type": "multiple-choice",
+        "label": "When bringing an object towards the eyes do they naturally converge?",
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "selectedValue": "",
+        "selectedValues": [],
+        "placeholder": "",
+        "required": false,
+        "allowOther": false,
+        "otherValue": "",
+        "hidden": false
+      },
+      "id": "object-convergence-field"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "visual-tracking-notes-field",
+        "type": "longAnswer",
+        "label": "Notes:",
+        "placeholder": "Enter additional notes about visual tracking",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "visual-tracking-notes-field"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "visual-scanning-field",
+        "type": "longAnswer",
+        "label": "Visual Scanning:",
+        "placeholder": "Enter details about visual scanning",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "visual-scanning-field"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "sequencing-field",
+        "type": "longAnswer",
+        "label": "Sequencing:",
+        "placeholder": "Enter details about sequencing skills",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "sequencing-field"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "visual-perceptual-skills-field",
+        "type": "longAnswer",
+        "label": "Visual Perceptual Skills:",
+        "placeholder": "Enter details about visual attention, discrimination, R/L discrimination",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "visual-perceptual-skills-field"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "oculo-motor-skills-field",
+        "type": "longAnswer",
+        "label": "Oculo-motor Skills:",
+        "placeholder": "Enter details about oculo-motor skills",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "oculo-motor-skills-field"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1,
+        "id": "cognition-section"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "3. COGNITION"
+        }
+      ],
+      "id": "cognition-section"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "attention-field",
+        "type": "longAnswer",
+        "label": "Attention:",
+        "placeholder": "Enter details about attention skills",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "attention-field"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "memory-field",
+        "type": "longAnswer",
+        "label": "Memory:",
+        "placeholder": "Enter details about memory skills",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "memory-field"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "cognition-sequencing-field",
+        "type": "longAnswer",
+        "label": "Sequencing:",
+        "placeholder": "Enter details about cognitive sequencing",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "cognition-sequencing-field"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "problem-solving-field",
+        "type": "longAnswer",
+        "label": "Problem Solving:",
+        "placeholder": "Enter details about problem solving skills",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "problem-solving-field"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "organisational-skills-field",
+        "type": "longAnswer",
+        "label": "Organisational Skills:",
+        "placeholder": "Enter details about organisational skills",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "organisational-skills-field"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1,
+        "id": "gross-motor-section"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "4. GROSS MOTOR"
+        }
+      ],
+      "id": "gross-motor-section"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "bilateral-coordination-field",
+        "type": "longAnswer",
+        "label": "Bilateral Coordination:",
+        "placeholder": "Enter details about bilateral coordination",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "bilateral-coordination-field"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "balance-field",
+        "type": "longAnswer",
+        "label": "Balance:",
+        "placeholder": "Enter details about balance",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "balance-field"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "core-stability-field",
+        "type": "longAnswer",
+        "label": "Core Stability:",
+        "placeholder": "Enter details about core stability",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "core-stability-field"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "aiming-throwing-field",
+        "type": "longAnswer",
+        "label": "Aiming and Throwing:",
+        "placeholder": "Enter details about aiming and throwing skills",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "aiming-throwing-field"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "activity-field",
+        "type": "longAnswer",
+        "label": "Activity:",
+        "placeholder": "Enter details about activity participation",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "activity-field"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "motor-movements-field",
+        "type": "longAnswer",
+        "label": "Motor Movements:",
+        "placeholder": "Enter details about motor movements",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "motor-movements-field"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1,
+        "id": "sensory-reactivity-section"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "5. SENSORY REACTIVITY - Underreactive/Overreactive/No Issues/Needs More Assessment"
+        }
+      ],
+      "id": "sensory-reactivity-section"
+    },
+    {
+      "type": "unifiedFormField",
+      "attrs": {
+        "id": "vestibular-proprioception-field",
+        "type": "multiple-choice",
+        "label": "Vestibular + Proprioception:",
+        "options": [
+          "Underreactive",
+          "Over reactive",
+          "No issues",
+          "Needs More Assessment"
+        ],
+        "selectedValue": "",
+        "selectedValues": [],
+        "placeholder": "",
+        "required": false,
+        "allowOther": false,
+        "otherValue": "",
+        "hidden": false
+      },
+      "id": "vestibular-proprioception-field"
+    },
+    {
+      "type": "unifiedFormField",
+      "attrs": {
+        "id": "auditory-field",
+        "type": "multiple-choice",
+        "label": "Auditory:",
+        "options": [
+          "Underreactive",
+          "Over reactive",
+          "No issues",
+          "Needs More Assessment"
+        ],
+        "selectedValue": "",
+        "selectedValues": [],
+        "placeholder": "",
+        "required": false,
+        "allowOther": false,
+        "otherValue": "",
+        "hidden": false
+      },
+      "id": "auditory-field"
+    },
+    {
+      "type": "unifiedFormField",
+      "attrs": {
+        "id": "oral-field",
+        "type": "multiple-choice",
+        "label": "Oral:",
+        "options": [
+          "Underreactive",
+          "Over reactive",
+          "No issues",
+          "Needs More Assessment"
+        ],
+        "selectedValue": "",
+        "selectedValues": [],
+        "placeholder": "",
+        "required": false,
+        "allowOther": false,
+        "otherValue": "",
+        "hidden": false
+      },
+      "id": "oral-field"
+    },
+    {
+      "type": "unifiedFormField",
+      "attrs": {
+        "id": "tactile-field",
+        "type": "multiple-choice",
+        "label": "Tactile:",
+        "options": [
+          "Underreactive",
+          "Over reactive",
+          "No issues",
+          "Needs More Assessment"
+        ],
+        "selectedValue": "",
+        "selectedValues": [],
+        "placeholder": "",
+        "required": false,
+        "allowOther": false,
+        "otherValue": "",
+        "hidden": false
+      },
+      "id": "tactile-field"
+    },
+    {
+      "type": "unifiedFormField",
+      "attrs": {
+        "id": "visual-sensory-field",
+        "type": "multiple-choice",
+        "label": "Visual:",
+        "options": [
+          "Underreactive",
+          "Over reactive",
+          "No issues",
+          "Needs More Assessment"
+        ],
+        "selectedValue": "",
+        "selectedValues": [],
+        "placeholder": "",
+        "required": false,
+        "allowOther": false,
+        "otherValue": "",
+        "hidden": false
+      },
+      "id": "visual-sensory-field"
+    },
+    {
+      "type": "unifiedFormField",
+      "attrs": {
+        "id": "behavioural-emotional-field",
+        "type": "multiple-choice",
+        "label": "Behavioural Emotional Regulation:",
+        "options": [
+          "Underreactive",
+          "Over reactive",
+          "No issues",
+          "Needs More Assessment"
+        ],
+        "selectedValue": "",
+        "selectedValues": [],
+        "placeholder": "",
+        "required": false,
+        "allowOther": false,
+        "otherValue": "",
+        "hidden": false
+      },
+      "id": "behavioural-emotional-field"
+    },
+    {
+      "type": "unifiedFormField",
+      "attrs": {
+        "id": "multisensory-field",
+        "type": "multiple-choice",
+        "label": "Multisensory:",
+        "options": [
+          "Underreactive",
+          "Over reactive",
+          "No issues",
+          "Needs More Assessment"
+        ],
+        "selectedValue": "",
+        "selectedValues": [],
+        "placeholder": "",
+        "required": false,
+        "allowOther": false,
+        "otherValue": "",
+        "hidden": false
+      },
+      "id": "multisensory-field"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "sensory-comments-field",
+        "type": "longAnswer",
+        "label": "Comments:",
+        "placeholder": "Enter additional comments about sensory reactivity",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "sensory-comments-field"
+    },
+    {
+      "type": "heading",
+      "attrs": {
+        "level": 1,
+        "id": "assessment-summary-section"
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "ASSESSMENT SUMMARY"
+        }
+      ],
+      "id": "assessment-summary-section"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "overall-impression-field",
+        "type": "longAnswer",
+        "label": "Overall Impression:",
+        "placeholder": "Enter overall assessment impression",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "overall-impression-field"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "recommendations-field",
+        "type": "longAnswer",
+        "label": "Recommendations:",
+        "placeholder": "Enter therapy recommendations and goals",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "recommendations-field"
+    },
+    {
+      "type": "unifiedAnswerField",
+      "attrs": {
+        "id": "additional-notes-field",
+        "type": "longAnswer",
+        "label": "Additional Notes:",
+        "placeholder": "Enter any additional notes or observations",
+        "value": "",
+        "required": false,
+        "hasDefaultAnswer": false,
+        "defaultAnswer": "",
+        "hasMinCharacters": false,
+        "minCharacters": 0,
+        "hasMaxCharacters": false,
+        "maxCharacters": 0,
+        "hidden": false
+      },
+      "id": "additional-notes-field"
+    }
+  ]
+}
